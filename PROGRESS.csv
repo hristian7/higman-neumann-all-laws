@@ -1,0 +1,401 @@
+law_id,direction,status,method,seconds,file
+42302852,to_hn,proved,Vampire default and ETP Lean replay,0.176,lean/PilotA.lean
+42302852,from_hn,proved,Ward group word reduction,0,lean/PilotA.lean
+42302946,to_hn,proved,Vampire default and ETP Lean replay,0.072,lean/Batch01.lean
+42302946,from_hn,proved,Ward group word reduction,0,lean/Batch01.lean
+42303162,to_hn,proved,Vampire default and ETP Lean replay,0.171,lean/PilotA.lean
+42303162,from_hn,proved,Ward group word reduction,0,lean/PilotA.lean
+42323122,to_hn,proved,Vampire default and ETP Lean replay,0.12,lean/Batch01.lean
+42323122,from_hn,proved,Ward group word reduction,0,lean/Batch01.lean
+42323216,to_hn,proved,reflexivity,0,lean/Batch01.lean
+42323216,from_hn,proved,reflexivity,0,lean/Batch01.lean
+42323432,to_hn,proved,Vampire default and ETP Lean replay,0.015,lean/Batch01.lean
+42323432,from_hn,proved,Ward group word reduction,0,lean/Batch01.lean
+42358580,to_hn,proved,Vampire lpo and ETP Lean replay,6.708,lean/Batch01.lean
+42358580,from_hn,proved,Ward group word reduction,0,lean/Batch01.lean
+42358644,to_hn,proved,Vampire default and ETP Lean replay,0.024,lean/Batch01.lean
+42358644,from_hn,proved,Ward group word reduction,0,lean/Batch01.lean
+42358811,to_hn,proved,Vampire default and ETP Lean replay,0.011,lean/Batch01.lean
+42358811,from_hn,proved,Ward group word reduction,0,lean/Batch01.lean
+42358978,to_hn,proved,Vampire default and ETP Lean replay,0.012,lean/Batch01.lean
+42358978,from_hn,proved,Ward group word reduction,0,lean/Batch01.lean
+42359145,to_hn,proved,Vampire default and ETP Lean replay,0.025,lean/Batch01.lean
+42359145,from_hn,proved,Ward group word reduction,0,lean/Batch01.lean
+42359357,to_hn,proved,Vampire default and ETP Lean replay,0.015,lean/Batch01.lean
+42359357,from_hn,proved,Ward group word reduction,0,lean/Batch01.lean
+44390541,to_hn,proved,Vampire default and ETP Lean replay,0.205,lean/Batch02.lean
+44390541,from_hn,proved,Ward group word reduction,0,lean/Batch02.lean
+44410811,to_hn,proved,Vampire default and ETP Lean replay,0.166,lean/Batch02.lean
+44410811,from_hn,proved,Ward group word reduction,0,lean/Batch02.lean
+44445959,to_hn,proved,Vampire default and ETP Lean replay,0.724,lean/Batch02.lean
+44445959,from_hn,proved,Ward group word reduction,0,lean/Batch02.lean
+44446330,to_hn,proved,Vampire default and ETP Lean replay,1.976,lean/Batch02.lean
+44446330,from_hn,proved,Ward group word reduction,0,lean/Batch02.lean
+44446361,to_hn,proved,Vampire lpo and ETP Lean replay,8.104,lean/Batch02.lean
+44446361,from_hn,proved,Ward group word reduction,0,lean/Batch02.lean
+44446423,to_hn,proved,Vampire default and ETP Lean replay,0.166,lean/Batch02.lean
+44446423,from_hn,proved,Ward group word reduction,0,lean/Batch02.lean
+44446458,to_hn,proved,Vampire default and ETP Lean replay,0.044,lean/Batch02.lean
+44446458,from_hn,proved,Ward group word reduction,0,lean/Batch02.lean
+48217845,to_hn,proved,Vampire lpo and ETP Lean replay,13.67,lean/Batch02.lean
+48217845,from_hn,proved,Ward group word reduction,0,lean/Batch02.lean
+48272890,to_hn,proved,ETP replay with unit Avatar aliases,9.875,lean/Recovery01.lean
+48272890,from_hn,proved,Ward group word reduction,0,lean/Batch02.lean
+48273390,to_hn_finite,proved,Finite bijective translations and Vampire replay,82.025,lean/RecoveryFinite.lean
+48273390,from_hn,proved,Ward group word reduction,0,lean/Batch18.lean
+48273536,to_hn,proved,Vampire casc and ETP Lean replay,5.717,lean/Batch02.lean
+48273536,from_hn,proved,Ward group word reduction,0,lean/Batch02.lean
+48273682,to_hn,proved,Vampire casc and ETP Lean replay,3.523,lean/Batch03.lean
+48273682,from_hn,proved,Ward group word reduction,0,lean/Batch03.lean
+48273989,to_hn,proved,Vampire default and ETP Lean replay,0.124,lean/Batch03.lean
+48273989,from_hn,proved,Ward group word reduction,0,lean/Batch03.lean
+58075659,to_hn,proved,Vampire default and ETP Lean replay,0.222,lean/Batch03.lean
+58075659,from_hn,proved,Ward group word reduction,0,lean/Batch03.lean
+58095929,to_hn,proved,Vampire default and ETP Lean replay,0.349,lean/Batch03.lean
+58095929,from_hn,proved,Ward group word reduction,0,lean/Batch03.lean
+58130179,to_hn,proved,Vampire casc and ETP Lean replay,7.337,lean/Batch03.lean
+58130179,from_hn,proved,Ward group word reduction,0,lean/Batch03.lean
+58130628,to_hn,proved,Vampire default and ETP Lean replay,0.265,lean/Batch03.lean
+58130628,from_hn,proved,Ward group word reduction,0,lean/Batch03.lean
+58131718,to_hn,proved,Vampire default and ETP Lean replay,0.214,lean/Batch03.lean
+58131718,from_hn,proved,Ward group word reduction,0,lean/Batch03.lean
+58131745,to_hn,proved,Vampire default and ETP Lean replay,0.031,lean/Batch03.lean
+58131745,from_hn,proved,Ward group word reduction,0,lean/Batch03.lean
+58131773,to_hn,proved,Vampire default and ETP Lean replay,0.158,lean/Batch03.lean
+58131773,from_hn,proved,Ward group word reduction,0,lean/Batch03.lean
+67953597,to_hn_finite,proved,Finite square argument and Vampire default replay,0.726,lean/PilotB.lean
+67953597,from_hn,proved,Ward group word reduction,0,lean/PilotB.lean
+67953691,to_hn_finite,proved,Finite translation argument and Vampire default replay,0.121,lean/Batch18.lean
+67953691,from_hn,proved,Ward group word reduction,0,lean/Batch18.lean
+67953907,to_hn,proved,Vampire lpo and ETP Lean replay,5.065,lean/Batch03.lean
+67953907,from_hn,proved,Ward group word reduction,0,lean/Batch03.lean
+67957244,to_hn,proved,Vampire default and ETP Lean replay,0.511,lean/Batch04.lean
+67957244,from_hn,proved,Ward group word reduction,0,lean/Batch04.lean
+67957681,to_hn,proved,Vampire default and ETP Lean replay,1.875,lean/Batch04.lean
+67957681,from_hn,proved,Ward group word reduction,0,lean/Batch04.lean
+67957848,to_hn,proved,Vampire default and ETP Lean replay,0.142,lean/Batch04.lean
+67957848,from_hn,proved,Ward group word reduction,0,lean/Batch04.lean
+67958015,to_hn,proved,Vampire lpo and ETP Lean replay,3.597,lean/Batch04.lean
+67958015,from_hn,proved,Ward group word reduction,0,lean/Batch04.lean
+67958182,to_hn,proved,ETP replay with ground term definitions,8.067,lean/Recovery01.lean
+67958182,from_hn,proved,Ward group word reduction,0,lean/Batch04.lean
+67958395,to_hn,proved,Vampire default and ETP Lean replay,0.087,lean/Batch04.lean
+67958395,from_hn,proved,Ward group word reduction,0,lean/Batch04.lean
+68185686,to_hn,proved,Vampire via Equation40,18.841,lean/Recovery01.lean
+68185686,from_hn,proved,Ward group word reduction,0,lean/Batch04.lean
+68189095,to_hn,proved,Vampire default and ETP Lean replay,0.33,lean/Batch04.lean
+68189095,from_hn,proved,Ward group word reduction,0,lean/Batch04.lean
+68189903,to_hn,proved,ETP replay with ground term definitions,8.094,lean/Recovery01.lean
+68189903,from_hn,proved,Ward group word reduction,0,lean/Batch04.lean
+68189965,to_hn,proved,ETP replay with ground term definitions,8.066,lean/Recovery01.lean
+68189965,from_hn,proved,Ward group word reduction,0,lean/Batch04.lean
+68189996,to_hn,proved,ETP replay with ground term definitions,8.067,lean/Recovery01.lean
+68189996,from_hn,proved,Ward group word reduction,0,lean/Batch05.lean
+68190031,to_hn,proved,Vampire default and ETP Lean replay,0.441,lean/Batch05.lean
+68190031,from_hn,proved,Ward group word reduction,0,lean/Batch05.lean
+68653446,to_hn,proved,Vampire via Equation11,30.477,lean/Recovery01.lean
+68653446,from_hn,proved,Ward group word reduction,0,lean/Batch05.lean
+68653573,to_hn,proved,Vampire via Equation11,35.648,lean/Recovery01.lean
+68653573,from_hn,proved,Ward group word reduction,0,lean/Batch05.lean
+68653719,to_hn,proved,ETP replay with ground term definitions,13.705,lean/Recovery01.lean
+68653719,from_hn,proved,Ward group word reduction,0,lean/Batch05.lean
+68653865,to_hn,proved,Vampire casc and ETP Lean replay,7.266,lean/Batch05.lean
+68653865,from_hn,proved,Ward group word reduction,0,lean/Batch05.lean
+68654183,to_hn,proved,Vampire default and ETP Lean replay,0.104,lean/Batch05.lean
+68654183,from_hn,proved,Ward group word reduction,0,lean/Batch05.lean
+69577454,to_hn,proved,ETP replay with ground term definitions,8.129,lean/Recovery01.lean
+69577454,from_hn,proved,Ward group word reduction,0,lean/Batch05.lean
+69580266,to_hn,proved,Vampire default and ETP Lean replay,1.141,lean/Batch05.lean
+69580266,from_hn,proved,Ward group word reduction,0,lean/Batch05.lean
+69581164,to_hn,proved,Vampire default and ETP Lean replay,0.073,lean/Batch05.lean
+69581164,from_hn,proved,Ward group word reduction,0,lean/Batch05.lean
+69581778,to_hn,proved,Vampire via Equation40,14.282,lean/Recovery02.lean
+69581778,from_hn,proved,Ward group word reduction,0,lean/Batch06.lean
+69581832,to_hn,proved,Vampire default and ETP Lean replay,0.043,lean/Batch06.lean
+69581832,from_hn,proved,Ward group word reduction,0,lean/Batch06.lean
+69581861,to_hn,proved,Vampire default and ETP Lean replay,0.024,lean/Batch06.lean
+69581861,from_hn,proved,Ward group word reduction,0,lean/Batch06.lean
+70970200,to_hn,proved,Vampire default and ETP Lean replay,0.254,lean/Batch06.lean
+70970200,from_hn,proved,Ward group word reduction,0,lean/Batch06.lean
+70973958,to_hn,proved,Vampire default and ETP Lean replay,0.107,lean/Batch06.lean
+70973958,from_hn,proved,Ward group word reduction,0,lean/Batch06.lean
+70978107,to_hn,proved,Vampire via Equation40,16.296,lean/Recovery02.lean
+70978107,from_hn,proved,Ward group word reduction,0,lean/Batch06.lean
+70978190,to_hn,proved,Vampire default and ETP Lean replay,0.093,lean/Batch06.lean
+70978190,from_hn,proved,Ward group word reduction,0,lean/Batch06.lean
+71553983,to_hn_finite,proved,Finite translation argument and Vampire default replay,0.814,lean/Batch18.lean
+71553983,from_hn,proved,Ward group word reduction,0,lean/Batch18.lean
+71557731,to_hn,proved,José Brox public Prover9 certificates via ETP superposition,67.063,lean/Forward71557731.lean
+71557731,from_hn,proved,Ward group word reduction,0,lean/Batch06.lean
+71558182,to_hn,proved,Vampire default and ETP Lean replay,0.136,lean/Batch06.lean
+71558182,from_hn,proved,Ward group word reduction,0,lean/Batch06.lean
+73169267,to_hn,proved,ETP replay with unit Avatar aliases,10.011,lean/Recovery02.lean
+73169267,from_hn,proved,Ward group word reduction,0,lean/Batch06.lean
+73173015,to_hn_finite,proved,Finite translation argument and Vampire default replay,0.208,lean/Batch19.lean
+73173015,from_hn,proved,Ward group word reduction,0,lean/Batch19.lean
+73173204,to_hn,proved,Vampire default and ETP Lean replay,0.13,lean/Batch07.lean
+73173204,from_hn,proved,Ward group word reduction,0,lean/Batch07.lean
+73179688,to_hn,proved,ETP replay with ground term definitions,8.109,lean/Recovery02.lean
+73179688,from_hn,proved,Ward group word reduction,0,lean/Batch07.lean
+73180065,to_hn,proved,ETP replay with ground term definitions,8.071,lean/Recovery02.lean
+73180065,from_hn,proved,Ward group word reduction,0,lean/Batch07.lean
+73180415,to_hn,proved,Vampire via Equation40,16.662,lean/Recovery02.lean
+73180415,from_hn,proved,Ward group word reduction,0,lean/Batch07.lean
+73180442,to_hn,proved,ETP replay with ground term definitions,8.077,lean/Recovery02.lean
+73180442,from_hn,proved,Ward group word reduction,0,lean/Batch07.lean
+73180499,to_hn,proved,Vampire default and ETP Lean replay,0.169,lean/Batch07.lean
+73180499,from_hn,proved,Ward group word reduction,0,lean/Batch07.lean
+73186121,to_hn,proved,Vampire casc and ETP Lean replay,7.402,lean/Batch07.lean
+73186121,from_hn,proved,Ward group word reduction,0,lean/Batch07.lean
+73198517,to_hn,proved,Vampire default and ETP Lean replay,0.216,lean/Batch07.lean
+73198517,from_hn,proved,Ward group word reduction,0,lean/Batch07.lean
+73210913,to_hn,proved,Vampire default and ETP Lean replay,0.248,lean/Batch07.lean
+73210913,from_hn,proved,Ward group word reduction,0,lean/Batch07.lean
+73231927,to_hn,proved,Vampire casc and ETP Lean replay,7.536,lean/Batch07.lean
+73231927,from_hn,proved,Ward group word reduction,0,lean/Batch07.lean
+73231955,to_hn,proved,Vampire default and ETP Lean replay,0.079,lean/Batch08.lean
+73231955,from_hn,proved,Ward group word reduction,0,lean/Batch08.lean
+73285871,to_hn_finite,proved,Vampire idempotent certificate and finite square-row cancellation,130.017,lean/Forward73285871.lean
+73285871,from_hn,proved,Ward group word reduction,0,lean/Batch19.lean
+73287395,to_hn,proved,Vampire CASC chain through checked Equation73300470,375.775,lean/Forward73287395.lean
+73287395,from_hn,proved,Ward group word reduction,0,lean/Batch08.lean
+73288447,to_hn_finite,proved,Vampire-guided left surjectivity and finite diagonal cancellation,89.035,lean/Forward73288447.lean
+73288447,from_hn,proved,Ward group word reduction,0,lean/Batch19.lean
+73290663,to_hn,proved,Prover9 short square consequence and Lean chain to Equation73300470,81.110,lean/Forward73290663.lean
+73290663,from_hn,proved,Ward group word reduction,0,lean/Batch08.lean
+73292531,to_hn_finite,proved,Finite bijective translations and Vampire replay,61.176,lean/RecoveryFinite.lean
+73292531,from_hn,proved,Ward group word reduction,0,lean/Batch19.lean
+73294472,to_hn,proved,Vampire default and ETP Lean replay,1.483,lean/Batch08.lean
+73294472,from_hn,proved,Ward group word reduction,0,lean/Batch08.lean
+73298835,to_hn,proved,Vampire via Equation11,36.867,lean/Recovery02.lean
+73298835,from_hn,proved,Ward group word reduction,0,lean/Batch08.lean
+73299635,to_hn,proved,Long Vampire CASC direct refutation with ETP Lean replay,206.046,lean/Forward73299635.lean
+73299635,from_hn,proved,Ward group word reduction,0,lean/Batch08.lean
+73300470,to_hn,proved,ETP replay with ground term definitions,8.063,lean/Recovery02.lean
+73300470,from_hn,proved,Ward group word reduction,0,lean/Batch08.lean
+75621653,to_hn,proved,Vampire default and ETP Lean replay,1.518,lean/Batch08.lean
+75621653,from_hn,proved,Ward group word reduction,0,lean/Batch08.lean
+75646445,to_hn,proved,Vampire casc and ETP Lean replay,4.11,lean/Batch08.lean
+75646445,from_hn,proved,Ward group word reduction,0,lean/Batch08.lean
+75667496,to_hn,proved,Vampire default and ETP Lean replay,0.58,lean/Batch08.lean
+75667496,from_hn,proved,Ward group word reduction,0,lean/Batch08.lean
+75667651,to_hn,proved,Vampire default and ETP Lean replay,0.055,lean/Batch09.lean
+75667651,from_hn,proved,Ward group word reduction,0,lean/Batch09.lean
+89176740,to_hn,proved,ETP replay with ground term definitions,8.079,lean/Recovery02.lean
+89176740,from_hn,proved,Ward group word reduction,0,lean/Batch09.lean
+89177565,to_hn_finite,proved,Finite translation argument and Vampire default replay,0.197,lean/Batch19.lean
+89177565,from_hn,proved,Ward group word reduction,0,lean/Batch19.lean
+89178865,to_hn,proved,Vampire default and ETP Lean replay,0.191,lean/Batch09.lean
+89178865,from_hn,proved,Ward group word reduction,0,lean/Batch09.lean
+89180041,to_hn,proved,Vampire default and ETP Lean replay,0.218,lean/Batch09.lean
+89180041,from_hn,proved,Ward group word reduction,0,lean/Batch09.lean
+89182328,to_hn,proved,Vampire default and ETP Lean replay,0.032,lean/Batch09.lean
+89182328,from_hn,proved,Ward group word reduction,0,lean/Batch09.lean
+89184615,to_hn,proved,Vampire default and ETP Lean replay,0.072,lean/Batch09.lean
+89184615,from_hn,proved,Ward group word reduction,0,lean/Batch09.lean
+89188156,to_hn,proved,Vampire lpo and ETP Lean replay,3.467,lean/Batch09.lean
+89188156,from_hn,proved,Ward group word reduction,0,lean/Batch09.lean
+89188210,to_hn,proved,Vampire casc and ETP Lean replay,2.157,lean/Batch09.lean
+89188210,from_hn,proved,Ward group word reduction,0,lean/Batch09.lean
+89188239,to_hn,proved,Vampire default and ETP Lean replay,0.057,lean/Batch09.lean
+89188239,from_hn,proved,Ward group word reduction,0,lean/Batch09.lean
+90206751,to_hn_finite,proved,Shared translation surjectivity and finite Ward algebra,65.259,lean/Forward90206751.lean
+90206751,from_hn,proved,Ward group word reduction,0,lean/Batch19.lean
+90209038,to_hn_finite,proved,Vampire-guided translation surjectivity and finite Ward algebra,64.376,lean/Forward90209038.lean
+90209038,from_hn,proved,Ward group word reduction,0,lean/Batch19.lean
+90214894,to_hn_finite,proved,Variable specialization to checked finite Equation90209038,56.069,lean/Forward90214894.lean
+90214894,from_hn,proved,Ward group word reduction,0,lean/Batch19.lean
+90252914,to_hn,proved,Vampire via Equation40,15.351,lean/Recovery03.lean
+90252914,from_hn,proved,Ward group word reduction,0,lean/Batch09.lean
+90263396,to_hn,proved,ETP replay with intermediate Equations 40,76.703,lean/Recovery05.lean
+90263396,from_hn,proved,Ward group word reduction,0,lean/Batch10.lean
+90265736,to_hn_finite,proved,Finite translation argument and Vampire default replay,15.019,lean/Batch19.lean
+90265736,from_hn,proved,Ward group word reduction,0,lean/Batch19.lean
+90271271,to_hn,proved,Vampire via Equation40,11.549,lean/Recovery03.lean
+90271271,from_hn,proved,Ward group word reduction,0,lean/Batch10.lean
+90276806,to_hn,proved,ETP replay with ground term definitions,8.169,lean/Recovery03.lean
+90276806,from_hn,proved,Ward group word reduction,0,lean/Batch10.lean
+90290863,to_hn,proved,Vampire default and ETP Lean replay,0.087,lean/Batch10.lean
+90290863,from_hn,proved,Ward group word reduction,0,lean/Batch10.lean
+102398486,to_hn,proved,Vampire default and ETP Lean replay,0.575,lean/Batch10.lean
+102398486,from_hn,proved,Ward group word reduction,0,lean/Batch10.lean
+102401815,to_hn,proved,ETP replay with ground term definitions,8.107,lean/Recovery03.lean
+102401815,from_hn,proved,Ward group word reduction,0,lean/Batch10.lean
+102402260,to_hn,proved,Vampire default and ETP Lean replay,0.092,lean/Batch10.lean
+102402260,from_hn,proved,Ward group word reduction,0,lean/Batch10.lean
+102402594,to_hn,proved,Vampire default and ETP Lean replay,0.039,lean/Batch10.lean
+102402594,from_hn,proved,Ward group word reduction,0,lean/Batch10.lean
+102402761,to_hn,proved,Vampire default and ETP Lean replay,0.073,lean/Batch10.lean
+102402761,from_hn,proved,Ward group word reduction,0,lean/Batch10.lean
+102402975,to_hn,proved,Vampire default and ETP Lean replay,0.031,lean/Batch10.lean
+102402975,from_hn,proved,Ward group word reduction,0,lean/Batch10.lean
+102744082,to_hn,proved,Prover9 square certificate via ETP superposition and Vampire-guided Ward algebra,83.031,lean/Forward102744082.lean
+102744082,from_hn,proved,Ward group word reduction,0,lean/Batch11.lean
+102747350,to_hn,proved,Vampire casc and ETP Lean replay,7.327,lean/Batch11.lean
+102747350,from_hn,proved,Ward group word reduction,0,lean/Batch11.lean
+102751108,to_hn,proved,ETP replay with ground term definitions,13.588,lean/Recovery03.lean
+102751108,from_hn,proved,Ward group word reduction,0,lean/Batch11.lean
+102755257,to_hn,proved,Vampire default and ETP Lean replay,0.801,lean/Batch11.lean
+102755257,from_hn,proved,Ward group word reduction,0,lean/Batch11.lean
+102755340,to_hn,proved,Vampire default and ETP Lean replay,0.043,lean/Batch11.lean
+102755340,from_hn,proved,Ward group word reduction,0,lean/Batch11.lean
+105877422,to_hn_finite,proved,Vampire-guided superposition and finite Ward algebra,68.095,lean/Forward105877422.lean
+105877422,from_hn,proved,Ward group word reduction,0,lean/Batch19.lean
+105877516,to_hn,proved,Vampire default and ETP Lean replay,0.018,lean/Batch11.lean
+105877516,from_hn,proved,Ward group word reduction,0,lean/Batch11.lean
+105877732,to_hn,proved,Vampire default and ETP Lean replay,0.039,lean/Batch11.lean
+105877732,from_hn,proved,Ward group word reduction,0,lean/Batch11.lean
+105881069,to_hn,proved,ETP replay with ground term definitions,8.085,lean/Recovery03.lean
+105881069,from_hn,proved,Ward group word reduction,0,lean/Batch11.lean
+105881506,to_hn,proved,Prover9 common squares and Lean chain to Equation105882220,68.339,lean/Forward105881506.lean
+105881506,from_hn,proved,Ward group word reduction,0,lean/Batch11.lean
+105881673,to_hn,proved,Vampire default and ETP Lean replay,0.029,lean/Batch11.lean
+105881673,from_hn,proved,Ward group word reduction,0,lean/Batch11.lean
+105881840,to_hn,proved,Vampire default and ETP Lean replay,0.162,lean/Batch12.lean
+105881840,from_hn,proved,Ward group word reduction,0,lean/Batch12.lean
+105882007,to_hn,proved,Vampire default and ETP Lean replay,0.782,lean/Batch12.lean
+105882007,from_hn,proved,Ward group word reduction,0,lean/Batch12.lean
+105882220,to_hn,proved,Vampire default and ETP Lean replay,0.037,lean/Batch12.lean
+105882220,from_hn,proved,Ward group word reduction,0,lean/Batch12.lean
+110519688,to_hn,proved,Vampire casc and ETP Lean replay,7.603,lean/Batch12.lean
+110519688,from_hn,proved,Ward group word reduction,0,lean/Batch12.lean
+110520065,to_hn,proved,Vampire default and ETP Lean replay,0.384,lean/Batch12.lean
+110520065,from_hn,proved,Ward group word reduction,0,lean/Batch12.lean
+110520442,to_hn,proved,Vampire via Equation11,24.042,lean/Recovery03.lean
+110520442,from_hn,proved,Ward group word reduction,0,lean/Batch12.lean
+110520510,to_hn,proved,Vampire casc and ETP Lean replay,7.502,lean/Batch12.lean
+110520510,from_hn,proved,Ward group word reduction,0,lean/Batch12.lean
+110520844,to_hn,proved,Vampire via Equation11,24.19,lean/Recovery03.lean
+110520844,from_hn,proved,Ward group word reduction,0,lean/Batch12.lean
+110521225,to_hn,proved,Vampire default and ETP Lean replay,0.175,lean/Batch12.lean
+110521225,from_hn,proved,Ward group word reduction,0,lean/Batch12.lean
+113068011,to_hn,proved,Vampire default and ETP Lean replay,0.065,lean/Batch12.lean
+113068011,from_hn,proved,Ward group word reduction,0,lean/Batch12.lean
+113071420,to_hn,proved,Vampire lpo and ETP Lean replay,4.026,lean/Batch13.lean
+113071420,from_hn,proved,Ward group word reduction,0,lean/Batch13.lean
+113072228,to_hn,proved,Vampire default and ETP Lean replay,1.226,lean/Batch13.lean
+113072228,from_hn,proved,Ward group word reduction,0,lean/Batch13.lean
+113072290,to_hn,proved,Vampire default and ETP Lean replay,0.274,lean/Batch13.lean
+113072290,from_hn,proved,Ward group word reduction,0,lean/Batch13.lean
+113072321,to_hn,proved,Vampire default and ETP Lean replay,0.034,lean/Batch13.lean
+113072321,from_hn,proved,Ward group word reduction,0,lean/Batch13.lean
+113072356,to_hn,proved,Vampire default and ETP Lean replay,0.213,lean/Batch13.lean
+113072356,from_hn,proved,Ward group word reduction,0,lean/Batch13.lean
+121882187,to_hn,proved,Vampire default and ETP Lean replay,0.074,lean/Batch13.lean
+121882187,from_hn,proved,Ward group word reduction,0,lean/Batch13.lean
+121884995,to_hn,proved,Vampire default and ETP Lean replay,0.094,lean/Batch13.lean
+121884995,from_hn,proved,Ward group word reduction,0,lean/Batch13.lean
+121885893,to_hn,proved,Vampire default and ETP Lean replay,0.107,lean/Batch13.lean
+121885893,from_hn,proved,Ward group word reduction,0,lean/Batch13.lean
+121886499,to_hn,proved,Vampire default and ETP Lean replay,0.104,lean/Batch13.lean
+121886499,from_hn,proved,Ward group word reduction,0,lean/Batch13.lean
+121886561,to_hn,proved,Vampire default and ETP Lean replay,0.065,lean/Batch13.lean
+121886561,from_hn,proved,Ward group word reduction,0,lean/Batch13.lean
+121886596,to_hn,proved,Vampire default and ETP Lean replay,0.068,lean/Batch14.lean
+121886596,from_hn,proved,Ward group word reduction,0,lean/Batch14.lean
+122350887,to_hn,proved,Vampire casc and ETP Lean replay,7.78,lean/Batch14.lean
+122350887,from_hn,proved,Ward group word reduction,0,lean/Batch14.lean
+122355028,to_hn,proved,Vampire default and ETP Lean replay,0.893,lean/Batch14.lean
+122355028,from_hn,proved,Ward group word reduction,0,lean/Batch14.lean
+122355125,to_hn,proved,Vampire default and ETP Lean replay,0.101,lean/Batch14.lean
+122355125,from_hn,proved,Ward group word reduction,0,lean/Batch14.lean
+122696042,to_hn,proved,Vampire default and ETP Lean replay,0.399,lean/Batch14.lean
+122696042,from_hn,proved,Ward group word reduction,0,lean/Batch14.lean
+122699868,to_hn,proved,Vampire default and ETP Lean replay,0.291,lean/Batch14.lean
+122699868,from_hn,proved,Ward group word reduction,0,lean/Batch14.lean
+122704164,to_hn,proved,Vampire via Equation40,11.123,lean/Recovery03.lean
+122704164,from_hn,proved,Ward group word reduction,0,lean/Batch14.lean
+122704989,to_hn,proved,ETP replay with ground term definitions,11.37,lean/Recovery03.lean
+122704989,from_hn,proved,Ward group word reduction,0,lean/Batch14.lean
+122705861,to_hn,proved,Vampire default and ETP Lean replay,0.088,lean/Batch14.lean
+122705861,from_hn,proved,Ward group word reduction,0,lean/Batch14.lean
+125133271,to_hn,proved,Vampire CASC without AVATAR using checked translation inverses,280.731,lean/Forward125133271.lean
+125133271,from_hn,proved,Ward group word reduction,0,lean/Batch14.lean
+125133544,to_hn,proved,Vampire via Equation40,15.602,lean/Recovery04.lean
+125133544,from_hn,proved,Ward group word reduction,0,lean/Batch15.lean
+125133690,to_hn,proved,Vampire via Equation40,14.722,lean/Recovery04.lean
+125133690,from_hn,proved,Ward group word reduction,0,lean/Batch15.lean
+125134008,to_hn,proved,Vampire default and ETP Lean replay,0.079,lean/Batch15.lean
+125134008,from_hn,proved,Ward group word reduction,0,lean/Batch15.lean
+126410158,to_hn,proved,Vampire lpo and ETP Lean replay,9.967,lean/Batch15.lean
+126410158,from_hn,proved,Ward group word reduction,0,lean/Batch15.lean
+126413906,to_hn,proved,Vampire via Equation40,15.419,lean/Recovery04.lean
+126413906,from_hn,proved,Ward group word reduction,0,lean/Batch15.lean
+126414357,to_hn,proved,Vampire default and ETP Lean replay,0.412,lean/Batch15.lean
+126414357,from_hn,proved,Ward group word reduction,0,lean/Batch15.lean
+129416953,to_hn_finite,proved,Finite translation argument and Vampire default replay,0.558,lean/Batch20.lean
+129416953,from_hn,proved,Ward group word reduction,0,lean/Batch20.lean
+129417142,to_hn,proved,Vampire via Equation40,14.37,lean/Recovery04.lean
+129417142,from_hn,proved,Ward group word reduction,0,lean/Batch15.lean
+129420890,to_hn_finite,proved,Finite translation argument and Vampire default replay,0.397,lean/Batch20.lean
+129420890,from_hn,proved,Ward group word reduction,0,lean/Batch20.lean
+129421079,to_hn,proved,Vampire casc and ETP Lean replay,7.766,lean/Batch15.lean
+129421079,from_hn,proved,Ward group word reduction,0,lean/Batch15.lean
+129427563,to_hn_finite,proved,Finite translation argument and Vampire default replay,0.17,lean/Batch20.lean
+129427563,from_hn,proved,Ward group word reduction,0,lean/Batch20.lean
+129427940,to_hn,proved,Vampire default and ETP Lean replay,0.095,lean/Batch15.lean
+129427940,from_hn,proved,Ward group word reduction,0,lean/Batch15.lean
+129428290,to_hn_finite,proved,Finite translation argument and Vampire default replay,0.183,lean/Batch20.lean
+129428290,from_hn,proved,Ward group word reduction,0,lean/Batch20.lean
+129428317,to_hn,proved,Vampire casc and ETP Lean replay,3.625,lean/Batch15.lean
+129428317,from_hn,proved,Ward group word reduction,0,lean/Batch15.lean
+129428374,to_hn,proved,Vampire default and ETP Lean replay,0.09,lean/Batch16.lean
+129428374,from_hn,proved,Ward group word reduction,0,lean/Batch16.lean
+147976245,to_hn,proved,Vampire default and ETP Lean replay,0.287,lean/Batch16.lean
+147976245,from_hn,proved,Ward group word reduction,0,lean/Batch16.lean
+147976527,to_hn,proved,ETP replay with ground term definitions,8.105,lean/Recovery04.lean
+147976527,from_hn,proved,Ward group word reduction,0,lean/Batch16.lean
+147979351,to_hn,proved,Vampire casc and ETP Lean replay,6.832,lean/Batch16.lean
+147979351,from_hn,proved,Ward group word reduction,0,lean/Batch16.lean
+147979800,to_hn,proved,Vampire default and ETP Lean replay,0.158,lean/Batch16.lean
+147979800,from_hn,proved,Ward group word reduction,0,lean/Batch16.lean
+147980249,to_hn,proved,Vampire lpo and ETP Lean replay,5.163,lean/Batch16.lean
+147980249,from_hn,proved,Ward group word reduction,0,lean/Batch16.lean
+147980899,to_hn,proved,ETP replay with ground term definitions,8.097,lean/Recovery04.lean
+147980899,from_hn,proved,Ward group word reduction,0,lean/Batch16.lean
+147980911,to_hn,proved,Vampire lpo and ETP Lean replay,6.063,lean/Batch16.lean
+147980911,from_hn,proved,Ward group word reduction,0,lean/Batch16.lean
+147980917,to_hn,proved,Vampire lpo and ETP Lean replay,2.815,lean/Batch16.lean
+147980917,from_hn,proved,Ward group word reduction,0,lean/Batch16.lean
+149944702,to_hn,proved,Vampire via Equation40,14.061,lean/Recovery04.lean
+149944702,from_hn,proved,Ward group word reduction,0,lean/Batch16.lean
+149948457,to_hn,proved,ETP replay with ground term definitions,8.12,lean/Recovery04.lean
+149948457,from_hn,proved,Ward group word reduction,0,lean/Batch17.lean
+149948639,to_hn,proved,Vampire default and ETP Lean replay,0.037,lean/Batch17.lean
+149948639,from_hn,proved,Ward group word reduction,0,lean/Batch17.lean
+149955111,to_hn,proved,Vampire via Equation40,10.937,lean/Recovery04.lean
+149955111,from_hn,proved,Ward group word reduction,0,lean/Batch17.lean
+149955500,to_hn,proved,Vampire lpo and ETP Lean replay,4.674,lean/Batch17.lean
+149955500,from_hn,proved,Ward group word reduction,0,lean/Batch17.lean
+149955907,to_hn,proved,Vampire default and ETP Lean replay,0.501,lean/Batch17.lean
+149955907,from_hn,proved,Ward group word reduction,0,lean/Batch17.lean
+149955913,to_hn,proved,ETP replay with ground term definitions,8.071,lean/Recovery04.lean
+149955913,from_hn,proved,Ward group word reduction,0,lean/Batch17.lean
+149955925,to_hn,proved,Vampire default and ETP Lean replay,0.036,lean/Batch17.lean
+149955925,from_hn,proved,Ward group word reduction,0,lean/Batch17.lean
+157254554,to_hn,proved,Vampire default and ETP Lean replay,0.204,lean/Batch17.lean
+157254554,from_hn,proved,Ward group word reduction,0,lean/Batch17.lean
+157257366,to_hn,proved,Vampire default and ETP Lean replay,0.576,lean/Batch17.lean
+157257366,from_hn,proved,Ward group word reduction,0,lean/Batch17.lean
+157258264,to_hn,proved,Vampire default and ETP Lean replay,0.777,lean/Batch17.lean
+157258264,from_hn,proved,Ward group word reduction,0,lean/Batch17.lean
+157258878,to_hn_finite,proved,Finite translation argument and Vampire lpo replay,2.841,lean/Batch20.lean
+157258878,from_hn,proved,Ward group word reduction,0,lean/Batch20.lean
+157258932,to_hn_finite,proved,Finite translation argument and Vampire default replay,0.715,lean/Batch20.lean
+157258932,from_hn,proved,Ward group word reduction,0,lean/Batch20.lean
+157258961,to_hn,proved,Vampire default and ETP Lean replay,0.062,lean/Batch18.lean
+157258961,from_hn,proved,Ward group word reduction,0,lean/Batch18.lean
+163863870,to_hn,proved,"Prover9 using Brox’s published settings, ETP superposition replay",312.004,lean/Forward163863870.lean
+163863870,from_hn,proved,Ward group word reduction,0,lean/Batch18.lean
+163867138,to_hn,proved,Vampire casc and ETP Lean replay,2.048,lean/Batch18.lean
+163867138,from_hn,proved,Ward group word reduction,0,lean/Batch18.lean
+163869006,to_hn,proved,"Prover9 common squares and Vampire completion, both replayed in Lean",122.201,lean/Forward163869006.lean
+163869006,from_hn,proved,Ward group word reduction,0,lean/Batch18.lean
+163870947,to_hn,proved,Vampire default and ETP Lean replay,0.343,lean/Batch18.lean
+163870947,from_hn,proved,Ward group word reduction,0,lean/Batch18.lean
+163875310,to_hn,proved,"ETP replay with intermediate Equations 40, 11",68.232,lean/Recovery05.lean
+163875310,from_hn,proved,Ward group word reduction,0,lean/Batch18.lean
+163876110,to_hn_finite,proved,Finite translation argument and Vampire default replay,2.019,lean/Batch20.lean
+163876110,from_hn,proved,Ward group word reduction,0,lean/Batch20.lean
+163876945,to_hn,proved,Vampire default and ETP Lean replay,0.062,lean/Batch18.lean
+163876945,from_hn,proved,Ward group word reduction,0,lean/Batch18.lean

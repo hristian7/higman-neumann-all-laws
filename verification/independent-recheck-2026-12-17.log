@@ -1,0 +1,61 @@
+Started Thu Dec 17 07:47:59 UTC 2026. Source: working copy of branch codex/hn-all-laws with restored settings. Log: /home/<user>/work/logs/hn-all-laws-check2-20261217T074759Z.txt
+
+=== 1. Reset the check copy to plain ETP and copy the Lean files (07:47:59 UTC)
+4:[leanOptions]
+5-pp.unicode.fun = true
+6-autoImplicit = false
+7-relaxedAutoImplicit = false
+49
+regenerated patch: 49 files
+
+=== 2. Banned-construct scan; work-limit lines listed separately (07:48:00 UTC)
+work-limit lines: 46
+other banned hits: none
+equational_theories/HNAllLaws/Ward.lean:110:macro "normalize_ward " w:term : tactic =>
+
+=== 3. Build the 49 modules with ETP's normal settings (07:48:00 UTC)
+build exit=0, seconds=96
+warnings in case modules: 0
+
+=== 4. Statement and axiom check (07:49:36 UTC)
+rows=400 restated=400 theorems=398 modules=49
+theorems with axiom lists: 396, with no axioms: 2, outside the standard three: 0
+
+=== 5. Kernel replay (leanchecker), batches of 10 (07:49:41 UTC)
+batch ok: 10
+batch ok: 10
+batch ok: 10
+batch ok: 10
+batch ok: 9
+leanchecker seconds=480
+
+=== 6. Lean4Lean (second kernel implementation), --exact, batches of 4, one thread (07:57:41 UTC)
+Lean4Lean equational_theories.HNAllLaws.Batch01 equational_theories.HNAllLaws.Batch02 equational_theories.HNAllLaws.Batch03 equational_theories.HNAllLaws.Batch04
+checked 108 declarations
+Lean4Lean equational_theories.HNAllLaws.Batch05 equational_theories.HNAllLaws.Batch06 equational_theories.HNAllLaws.Batch07 equational_theories.HNAllLaws.Batch08
+checked 84 declarations
+Lean4Lean equational_theories.HNAllLaws.Batch09 equational_theories.HNAllLaws.Batch10 equational_theories.HNAllLaws.Batch11 equational_theories.HNAllLaws.Batch12
+checked 96 declarations
+Lean4Lean equational_theories.HNAllLaws.Batch13 equational_theories.HNAllLaws.Batch14 equational_theories.HNAllLaws.Batch15 equational_theories.HNAllLaws.Batch16
+checked 100 declarations
+Lean4Lean equational_theories.HNAllLaws.Batch17 equational_theories.HNAllLaws.Batch18 equational_theories.HNAllLaws.Batch19 equational_theories.HNAllLaws.Batch20
+checked 83 declarations
+Lean4Lean equational_theories.HNAllLaws.Forward102744082 equational_theories.HNAllLaws.Forward105877422 equational_theories.HNAllLaws.Forward105881506 equational_theories.HNAllLaws.Forward125133271
+checked 9 declarations
+Lean4Lean equational_theories.HNAllLaws.Forward163863870 equational_theories.HNAllLaws.Forward163869006 equational_theories.HNAllLaws.Forward71557731 equational_theories.HNAllLaws.Forward73285871
+checked 24 declarations
+Lean4Lean equational_theories.HNAllLaws.Forward73287395 equational_theories.HNAllLaws.Forward73288447 equational_theories.HNAllLaws.Forward73290663 equational_theories.HNAllLaws.Forward73299635
+checked 8 declarations
+Lean4Lean equational_theories.HNAllLaws.Forward90206751 equational_theories.HNAllLaws.Forward90209038 equational_theories.HNAllLaws.Forward90214894 equational_theories.HNAllLaws.Laws
+checked 601 declarations
+Lean4Lean equational_theories.HNAllLaws.Middle equational_theories.HNAllLaws.PairedGroup equational_theories.HNAllLaws.PilotA equational_theories.HNAllLaws.PilotB
+checked 44 declarations
+Lean4Lean equational_theories.HNAllLaws.Recovery01 equational_theories.HNAllLaws.Recovery02 equational_theories.HNAllLaws.Recovery03 equational_theories.HNAllLaws.Recovery04
+checked 80 declarations
+Lean4Lean equational_theories.HNAllLaws.Recovery05 equational_theories.HNAllLaws.RecoveryFinite equational_theories.HNAllLaws.Replay equational_theories.HNAllLaws.SquareChains
+checked 13 declarations
+Lean4Lean equational_theories.HNAllLaws.Ward
+checked 35 declarations
+lean4lean seconds=331
+
+ALL CHECKS PASSED. Finished Thu Dec 17 08:03:13 UTC 2026

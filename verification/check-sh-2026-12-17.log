@@ -1,0 +1,1567 @@
+Started Thu Dec 17 08:54:46 UTC 2026. Package copy on the Linux disk: higman-neumann-all-laws, patches/lean.diff SHA-256 2082e416ff95d929b8a3147c7ea31c75a086c959872f1df4e12b53b39b681ec1
+UnZip 6.00 of 20 April 2009, by Debian. Original by Info-ZIP.
+sympy 1.14.0
+6f6814bdea928079dafad061ee84ca65c7746791
+codex/hn-all-laws
+Policy scan passed for 49 Lean files and 18920 added patch lines; 46 scoped work-limit settings, each directly above a theorem.
+199 exact JSON declarations, 1 reused from ETP.
+ETP find_equation_id.py with SymPy 1.14.0: 213/213 match.
+/home/<user>/work/hn-all-laws-check/vampire-v5.1.2/vampire: OK
+equational_theories/Generated/VampireProven/src/vampire_proofs.py:66: SyntaxWarning: "\w" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\w"? A raw string is also an option.
+  variables = natural_sort({x for x in re.findall("\w+", statement) if "sK" not in x})
+Build completed successfully (646 jobs).
+Building 49 case modules into empty directory /home/<user>/work/hn-all-laws-check/hn-check.OOTva1dx/olean
+Building equational_theories.HNAllLaws.Laws with warnings as errors
+Building equational_theories.HNAllLaws.Replay with warnings as errors
+'HNAllLaws.Replay.Equation42323216_implies_Equation11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Forward73299635 with warnings as errors
+'HNAllLaws.Equation73299635_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Middle with warnings as errors
+'HNAllLaws.Middle.rightInjective71557731' does not depend on any axioms
+'HNAllLaws.Middle.squareRowSurjective71557731' does not depend on any axioms
+'HNAllLaws.Middle.rightInjective73290663' does not depend on any axioms
+'HNAllLaws.Middle.squareRowSurjective73290663' does not depend on any axioms
+'HNAllLaws.Middle.leftInjective125133271' does not depend on any axioms
+'HNAllLaws.Middle.rightSurjective125133271' does not depend on any axioms
+'HNAllLaws.Middle.rightSurjective163863870' does not depend on any axioms
+'HNAllLaws.Middle.rightSurjective163869006' does not depend on any axioms
+'HNAllLaws.Middle.squareRowBijective73285871' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Middle.squareRowBijective73288447' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Middle.inverseOnImage_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Middle.pairInvariantOfLeftParameter' does not depend on any axioms
+'HNAllLaws.Middle.pairInvariantOfRightParameter' does not depend on any axioms
+'HNAllLaws.Middle.squaresOfPairInvariant' does not depend on any axioms
+Building equational_theories.HNAllLaws.Forward163863870 with warnings as errors
+'HNAllLaws.Equation163863870_implies_Equation42323216' does not depend on any axioms
+Building equational_theories.HNAllLaws.Forward102744082 with warnings as errors
+'HNAllLaws.Middle.identities102744082' does not depend on any axioms
+'HNAllLaws.Middle.rightInjective102744082' does not depend on any axioms
+'HNAllLaws.Equation102744082_implies_Equation42323216' does not depend on any axioms
+Building equational_theories.HNAllLaws.Forward163869006 with warnings as errors
+'HNAllLaws.Middle.squares163869006' does not depend on any axioms
+'HNAllLaws.Equation163869006_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Ward with warnings as errors
+'HNAllLaws.Ward.ofHN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Ward.inv_unit' does not depend on any axioms
+'HNAllLaws.Ward.inv_inv' does not depend on any axioms
+'HNAllLaws.Ward.inv_div' does not depend on any axioms
+'HNAllLaws.Ward.shift' does not depend on any axioms
+'HNAllLaws.Ward.div_eq_mul_inv' does not depend on any axioms
+'HNAllLaws.Ward.mul_assoc' does not depend on any axioms
+'HNAllLaws.Ward.inv_mul' does not depend on any axioms
+'HNAllLaws.Ward.mul_unit' does not depend on any axioms
+'HNAllLaws.Ward.unit_mul' does not depend on any axioms
+'HNAllLaws.Ward.inv_mul_self' does not depend on any axioms
+'HNAllLaws.Ward.mul_inv_self' does not depend on any axioms
+'HNAllLaws.Ward.mul_inv_cancel' does not depend on any axioms
+'HNAllLaws.Ward.inv_mul_cancel' does not depend on any axioms
+Building equational_theories.HNAllLaws.Forward125133271 with warnings as errors
+'HNAllLaws.Equation125133271_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.PairedGroup with warnings as errors
+'HNAllLaws.Middle.groupIsotopeOfPairInvariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Middle.hnOf90206751OfBijective' depends on axioms: [propext]
+'HNAllLaws.Middle.hnOf90209038OfBijective' depends on axioms: [propext]
+'HNAllLaws.Middle.hnOf90214894OfBijective' depends on axioms: [propext]
+'HNAllLaws.Middle.hnOf105877422OfBijective' depends on axioms: [propext]
+'HNAllLaws.Middle.hnOf105881506OfBijective' depends on axioms: [propext]
+'HNAllLaws.Middle.hnOf73285871OfBijective' depends on axioms: [propext]
+'HNAllLaws.Middle.hnOf73288447OfBijective' depends on axioms: [propext]
+'HNAllLaws.Middle.hnOf73285871OfSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Middle.hnOf73288447OfSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Middle.hnOf90206751OfSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Middle.hnOf90209038OfSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Middle.hnOf90214894OfSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Middle.hnOf105877422OfSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Batch09 with warnings as errors
+'HNAllLaws.Equation75667651_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation75667651' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation89176740' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation89178865_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation89178865' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation89180041_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation89180041' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation89182328_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation89182328' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation89184615_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation89184615' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation89188156_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation89188156' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation89188210_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation89188210' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation89188239_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation89188239' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation90252914' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Recovery01 with warnings as errors
+'HNAllLaws.Equation48272890_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation67958182_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68185686_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68189903_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68189965_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68189996_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68653446_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68653573_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68653719_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation69577454_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Batch06 with warnings as errors
+'HNAllLaws.Equation42323216_implies_Equation69581778' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation69581832_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation69581832' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation69581861_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation69581861' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation70970200_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation70970200' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation70973958_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation70973958' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation70978107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation70978190_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation70978190' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation71557731' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation71558182_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation71558182' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73169267' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Forward71557731 with warnings as errors
+'HNAllLaws.Equation71557731_implies_Equation42323216' depends on axioms: [propext]
+Building equational_theories.HNAllLaws.Recovery04 with warnings as errors
+'HNAllLaws.Equation125133544_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation125133690_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation126413906_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation129417142_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation147976527_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation147980899_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation149944702_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation149948457_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation149955111_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation149955913_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Batch08 with warnings as errors
+'HNAllLaws.Equation73231955_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73231955' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73287395' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73290663' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73294472_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73294472' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73298835' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73299635' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73300470' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation75621653_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation75621653' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation75646445_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation75646445' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation75667496_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation75667496' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Batch19 with warnings as errors
+'HNAllLaws.Equation73173015_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73173015' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73285871' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73288447' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73292531' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation89177565_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation89177565' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation90206751' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation90209038' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation90214894' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation90265736_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation90265736' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation105877422' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Batch05 with warnings as errors
+'HNAllLaws.Equation42323216_implies_Equation68189996' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68190031_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation68190031' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation68653446' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation68653573' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation68653719' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68653865_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation68653865' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68654183_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation68654183' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation69577454' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation69580266_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation69580266' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation69581164_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation69581164' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.PilotB with warnings as errors
+'HNAllLaws.Equation67953597_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation67953597' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.PilotA with warnings as errors
+'HNAllLaws.Equation42302852_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42302852' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42303162_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42303162' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Batch16 with warnings as errors
+'HNAllLaws.Equation129428374_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation129428374' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation147976245_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation147976245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation147976527' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation147979351_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation147979351' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation147979800_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation147979800' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation147980249_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation147980249' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation147980899' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation147980911_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation147980911' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation147980917_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation147980917' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation149944702' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Batch04 with warnings as errors
+'HNAllLaws.Equation67957244_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation67957244' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation67957681_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation67957681' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation67957848_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation67957848' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation67958015_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation67958015' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation67958182' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation67958395_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation67958395' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation68185686' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68189095_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation68189095' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation68189903' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation68189965' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Batch13 with warnings as errors
+'HNAllLaws.Equation113071420_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation113071420' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation113072228_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation113072228' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation113072290_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation113072290' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation113072321_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation113072321' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation113072356_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation113072356' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation121882187_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation121882187' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation121884995_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation121884995' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation121885893_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation121885893' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation121886499_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation121886499' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation121886561_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation121886561' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Batch18 with warnings as errors
+'HNAllLaws.Equation157258961_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation157258961' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation163863870' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation163867138_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation163867138' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation163869006' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation163870947_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation163870947' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation163875310' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation163876945_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation163876945' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation48273390' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation67953691_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation67953691' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation71553983_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation71553983' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Recovery03 with warnings as errors
+'HNAllLaws.Equation90252914_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation90271271_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation90276806_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation102401815_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation102751108_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation105881069_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation110520442_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation110520844_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation122704164_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation122704989_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Batch11 with warnings as errors
+'HNAllLaws.Equation42323216_implies_Equation102744082' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation102747350_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation102747350' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation102751108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation102755257_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation102755257' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation102755340_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation102755340' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation105877516_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation105877516' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation105877732_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation105877732' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation105881069' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation105881506' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation105881673_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation105881673' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Recovery05 with warnings as errors
+'HNAllLaws.Equation90263396_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation163875310_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Batch03 with warnings as errors
+'HNAllLaws.Equation48273682_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation48273682' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation48273989_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation48273989' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation58075659_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation58075659' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation58095929_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation58095929' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation58130179_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation58130179' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation58130628_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation58130628' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation58131718_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation58131718' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation58131745_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation58131745' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation58131773_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation58131773' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation67953907_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation67953907' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Batch15 with warnings as errors
+'HNAllLaws.Equation42323216_implies_Equation125133544' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation125133690' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation125134008_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation125134008' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation126410158_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation126410158' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation126413906' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation126414357_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation126414357' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation129417142' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation129421079_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation129421079' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation129427940_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation129427940' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation129428317_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation129428317' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Batch07 with warnings as errors
+'HNAllLaws.Equation73173204_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73173204' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73179688' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73180065' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73180415' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73180442' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73180499_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73180499' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73186121_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73186121' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73198517_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73198517' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73210913_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73210913' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73231927_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73231927' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Batch10 with warnings as errors
+'HNAllLaws.Equation42323216_implies_Equation90263396' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation90271271' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation90276806' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation90290863_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation90290863' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation102398486_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation102398486' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation102401815' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation102402260_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation102402260' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation102402594_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation102402594' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation102402761_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation102402761' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation102402975_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation102402975' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Batch02 with warnings as errors
+'HNAllLaws.Equation44390541_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation44390541' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation44410811_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation44410811' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation44445959_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation44445959' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation44446330_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation44446330' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation44446361_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation44446361' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation44446423_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation44446423' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation44446458_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation44446458' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation48217845_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation48217845' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation48272890' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation48273536_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation48273536' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Batch17 with warnings as errors
+'HNAllLaws.Equation42323216_implies_Equation149948457' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation149948639_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation149948639' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation149955111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation149955500_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation149955500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation149955907_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation149955907' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation149955913' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation149955925_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation149955925' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation157254554_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation157254554' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation157257366_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation157257366' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation157258264_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation157258264' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Batch12 with warnings as errors
+'HNAllLaws.Equation105881840_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation105881840' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation105882007_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation105882007' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation105882220_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation105882220' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation110519688_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation110519688' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation110520065_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation110520065' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation110520442' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation110520510_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation110520510' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation110520844' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation110521225_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation110521225' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation113068011_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation113068011' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Recovery02 with warnings as errors
+'HNAllLaws.Equation69581778_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation70978107_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73169267_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73179688_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73180065_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73180415_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73180442_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73298835_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73300470_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation89176740_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Batch20 with warnings as errors
+'HNAllLaws.Equation129416953_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation129416953' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation129420890_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation129420890' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation129427563_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation129427563' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation129428290_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation129428290' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation157258878_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation157258878' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation157258932_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation157258932' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation163876110_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation163876110' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Batch14 with warnings as errors
+'HNAllLaws.Equation121886596_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation121886596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation122350887_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation122350887' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation122355028_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation122355028' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation122355125_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation122355125' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation122696042_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation122696042' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation122699868_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation122699868' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation122704164' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation122704989' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation122705861_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation122705861' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation125133271' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.RecoveryFinite with warnings as errors
+'HNAllLaws.Equation48273390_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73292531_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Batch01 with warnings as errors
+'HNAllLaws.Equation42302946_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42302946' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323122_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42323122' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_iff_Equation42323216' does not depend on any axioms
+'HNAllLaws.Equation42323432_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42323432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42358580_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42358580' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42358644_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42358644' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42358811_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42358811' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42358978_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42358978' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42359145_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42359145' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42359357_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42359357' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Forward90209038 with warnings as errors
+'HNAllLaws.Middle.pairedSurjective' does not depend on any axioms
+'HNAllLaws.Equation90209038_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Forward73288447 with warnings as errors
+'HNAllLaws.Middle.translations73288447' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73288447_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Forward73285871 with warnings as errors
+'HNAllLaws.Equation73285871_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Forward105877422 with warnings as errors
+'HNAllLaws.Equation105877422_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Forward73287395 with warnings as errors
+'HNAllLaws.Equation73287395_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.SquareChains with warnings as errors
+'HNAllLaws.Middle.hnOf73290663OfSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Middle.hnOf105881506OfSquares' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Forward90206751 with warnings as errors
+'HNAllLaws.Equation90206751_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Forward90214894 with warnings as errors
+'HNAllLaws.Equation90214894_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Forward73290663 with warnings as errors
+'HNAllLaws.Equation73290663_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building equational_theories.HNAllLaws.Forward105881506 with warnings as errors
+'HNAllLaws.Equation105881506_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+HNDECL HNAllLaws.Equation42323216_implies_Equation73180415 equational_theories.HNAllLaws.Batch07
+HNDECL HNAllLaws.Equation89184615_implies_Equation42323216 equational_theories.HNAllLaws.Batch09
+HNDECL HNAllLaws.Equation42323216_implies_Equation102402761 equational_theories.HNAllLaws.Batch10
+HNDECL HNAllLaws.Equation73231955_implies_Equation42323216 equational_theories.HNAllLaws.Batch08
+HNDECL HNAllLaws.Equation42323216_implies_Equation149948457 equational_theories.HNAllLaws.Batch17
+HNDECL HNAllLaws.Equation42323216_implies_Equation129420890 equational_theories.HNAllLaws.Batch20
+HNDECL HNAllLaws.Equation48273390_implies_Equation42323216 equational_theories.HNAllLaws.RecoveryFinite
+HNDECL HNAllLaws.Equation102751108_implies_Equation42323216 equational_theories.HNAllLaws.Recovery03
+HNDECL HNAllLaws.Equation163863870_implies_Equation42323216 equational_theories.HNAllLaws.Forward163863870
+HNDECL HNAllLaws.Equation42323216_implies_Equation90276806 equational_theories.HNAllLaws.Batch10
+HNDECL HNAllLaws.Equation42323216_implies_Equation42323122 equational_theories.HNAllLaws.Batch01
+HNDECL HNAllLaws.Equation44446361_implies_Equation42323216 equational_theories.HNAllLaws.Batch02
+HNDECL HNAllLaws.Equation44446330_implies_Equation42323216 equational_theories.HNAllLaws.Batch02
+HNDECL HNAllLaws.Equation44410811_implies_Equation42323216 equational_theories.HNAllLaws.Batch02
+HNDECL HNAllLaws.Equation163876110_implies_Equation42323216 equational_theories.HNAllLaws.Batch20
+HNDECL HNAllLaws.Equation75646445_implies_Equation42323216 equational_theories.HNAllLaws.Batch08
+HNDECL HNAllLaws.Equation42323216_implies_Equation125134008 equational_theories.HNAllLaws.Batch15
+HNDECL HNAllLaws.Equation122696042_implies_Equation42323216 equational_theories.HNAllLaws.Batch14
+HNDECL HNAllLaws.Equation42323216_implies_Equation48273682 equational_theories.HNAllLaws.Batch03
+HNDECL HNAllLaws.Equation42323216_implies_Equation102402975 equational_theories.HNAllLaws.Batch10
+HNDECL HNAllLaws.Equation42323216_implies_Equation42358580 equational_theories.HNAllLaws.Batch01
+HNDECL HNAllLaws.Equation105877422_implies_Equation42323216 equational_theories.HNAllLaws.Forward105877422
+HNDECL HNAllLaws.Equation67957244_implies_Equation42323216 equational_theories.HNAllLaws.Batch04
+HNDECL HNAllLaws.Equation125133690_implies_Equation42323216 equational_theories.HNAllLaws.Recovery04
+HNDECL HNAllLaws.Equation42323216_implies_Equation42359357 equational_theories.HNAllLaws.Batch01
+HNDECL HNAllLaws.Equation42323216_implies_Equation121884995 equational_theories.HNAllLaws.Batch13
+HNDECL HNAllLaws.Equation42323216_implies_Equation67957848 equational_theories.HNAllLaws.Batch04
+HNDECL HNAllLaws.Equation42323216_implies_Equation157254554 equational_theories.HNAllLaws.Batch17
+HNDECL HNAllLaws.Equation121882187_implies_Equation42323216 equational_theories.HNAllLaws.Batch13
+HNDECL HNAllLaws.Equation42323216_implies_Equation89180041 equational_theories.HNAllLaws.Batch09
+HNDECL HNAllLaws.Equation42323216_implies_Equation110519688 equational_theories.HNAllLaws.Batch12
+HNDECL HNAllLaws.Equation42323216_implies_Equation67953597 equational_theories.HNAllLaws.PilotB
+HNDECL HNAllLaws.Equation42323216_implies_Equation75667651 equational_theories.HNAllLaws.Batch09
+HNDECL HNAllLaws.Equation42323216_implies_Equation67953907 equational_theories.HNAllLaws.Batch03
+HNDECL HNAllLaws.Equation149948639_implies_Equation42323216 equational_theories.HNAllLaws.Batch17
+HNDECL HNAllLaws.Equation67953907_implies_Equation42323216 equational_theories.HNAllLaws.Batch03
+HNDECL HNAllLaws.Equation42323216_implies_Equation105882007 equational_theories.HNAllLaws.Batch12
+HNDECL HNAllLaws.Equation42323216_implies_Equation163876110 equational_theories.HNAllLaws.Batch20
+HNDECL HNAllLaws.Equation42323216_implies_Equation68653865 equational_theories.HNAllLaws.Batch05
+HNDECL HNAllLaws.Equation75667651_implies_Equation42323216 equational_theories.HNAllLaws.Batch09
+HNDECL HNAllLaws.Equation42358644_implies_Equation42323216 equational_theories.HNAllLaws.Batch01
+HNDECL HNAllLaws.Equation42323216_implies_Equation42303162 equational_theories.HNAllLaws.PilotA
+HNDECL HNAllLaws.Equation42323216_implies_Equation147976527 equational_theories.HNAllLaws.Batch16
+HNDECL HNAllLaws.Equation69581861_implies_Equation42323216 equational_theories.HNAllLaws.Batch06
+HNDECL HNAllLaws.Equation122704164_implies_Equation42323216 equational_theories.HNAllLaws.Recovery03
+HNDECL HNAllLaws.Equation42323216_implies_Equation113072356 equational_theories.HNAllLaws.Batch13
+HNDECL HNAllLaws.Equation42323216_implies_Equation58130628 equational_theories.HNAllLaws.Batch03
+HNDECL HNAllLaws.Equation68654183_implies_Equation42323216 equational_theories.HNAllLaws.Batch05
+HNDECL HNAllLaws.Equation42323216_implies_Equation105877732 equational_theories.HNAllLaws.Batch11
+HNDECL HNAllLaws.Equation42323216_implies_Equation67957244 equational_theories.HNAllLaws.Batch04
+HNDECL HNAllLaws.Equation129428317_implies_Equation42323216 equational_theories.HNAllLaws.Batch15
+HNDECL HNAllLaws.Equation126413906_implies_Equation42323216 equational_theories.HNAllLaws.Recovery04
+HNDECL HNAllLaws.Equation42323216_implies_Equation58131745 equational_theories.HNAllLaws.Batch03
+HNDECL HNAllLaws.Equation42323216_implies_Equation68653573 equational_theories.HNAllLaws.Batch05
+HNDECL HNAllLaws.Equation126410158_implies_Equation42323216 equational_theories.HNAllLaws.Batch15
+HNDECL HNAllLaws.Equation42323216_implies_Equation70978107 equational_theories.HNAllLaws.Batch06
+HNDECL HNAllLaws.Equation42323216_implies_Equation125133271 equational_theories.HNAllLaws.Batch14
+HNDECL HNAllLaws.Equation89176740_implies_Equation42323216 equational_theories.HNAllLaws.Recovery02
+HNDECL HNAllLaws.Equation102755340_implies_Equation42323216 equational_theories.HNAllLaws.Batch11
+HNDECL HNAllLaws.Equation70970200_implies_Equation42323216 equational_theories.HNAllLaws.Batch06
+HNDECL HNAllLaws.Equation149944702_implies_Equation42323216 equational_theories.HNAllLaws.Recovery04
+HNDECL HNAllLaws.Equation42323216_implies_Equation89188156 equational_theories.HNAllLaws.Batch09
+HNDECL HNAllLaws.Equation73173015_implies_Equation42323216 equational_theories.HNAllLaws.Batch19
+HNDECL HNAllLaws.Equation147980917_implies_Equation42323216 equational_theories.HNAllLaws.Batch16
+HNDECL HNAllLaws.Equation42323216_implies_Equation149955913 equational_theories.HNAllLaws.Batch17
+HNDECL HNAllLaws.Equation129427940_implies_Equation42323216 equational_theories.HNAllLaws.Batch15
+HNDECL HNAllLaws.Equation42323216_implies_Equation68189965 equational_theories.HNAllLaws.Batch04
+HNDECL HNAllLaws.Equation90252914_implies_Equation42323216 equational_theories.HNAllLaws.Recovery03
+HNDECL HNAllLaws.Equation157258264_implies_Equation42323216 equational_theories.HNAllLaws.Batch17
+HNDECL HNAllLaws.Equation67957681_implies_Equation42323216 equational_theories.HNAllLaws.Batch04
+HNDECL HNAllLaws.Equation147979351_implies_Equation42323216 equational_theories.HNAllLaws.Batch16
+HNDECL HNAllLaws.Equation110519688_implies_Equation42323216 equational_theories.HNAllLaws.Batch12
+HNDECL HNAllLaws.Equation149955907_implies_Equation42323216 equational_theories.HNAllLaws.Batch17
+HNDECL HNAllLaws.Equation71553983_implies_Equation42323216 equational_theories.HNAllLaws.Batch18
+HNDECL HNAllLaws.Equation102744082_implies_Equation42323216 equational_theories.HNAllLaws.Forward102744082
+HNDECL HNAllLaws.Equation125133271_implies_Equation42323216 equational_theories.HNAllLaws.Forward125133271
+HNDECL HNAllLaws.Equation73179688_implies_Equation42323216 equational_theories.HNAllLaws.Recovery02
+HNDECL HNAllLaws.Equation42323216_implies_Equation44446330 equational_theories.HNAllLaws.Batch02
+HNDECL HNAllLaws.Equation42323122_implies_Equation42323216 equational_theories.HNAllLaws.Batch01
+HNDECL HNAllLaws.Equation42323216_implies_Equation122704989 equational_theories.HNAllLaws.Batch14
+HNDECL HNAllLaws.Equation89178865_implies_Equation42323216 equational_theories.HNAllLaws.Batch09
+HNDECL HNAllLaws.Equation129428374_implies_Equation42323216 equational_theories.HNAllLaws.Batch16
+HNDECL HNAllLaws.Equation90209038_implies_Equation42323216 equational_theories.HNAllLaws.Forward90209038
+HNDECL HNAllLaws.Equation42323216_implies_Equation58075659 equational_theories.HNAllLaws.Batch03
+HNDECL HNAllLaws.Equation42323216_implies_Equation73299635 equational_theories.HNAllLaws.Batch08
+HNDECL HNAllLaws.Equation129421079_implies_Equation42323216 equational_theories.HNAllLaws.Batch15
+HNDECL HNAllLaws.Equation42323216_implies_Equation122355125 equational_theories.HNAllLaws.Batch14
+HNDECL HNAllLaws.Equation89180041_implies_Equation42323216 equational_theories.HNAllLaws.Batch09
+HNDECL HNAllLaws.Equation42323216_implies_Equation73179688 equational_theories.HNAllLaws.Batch07
+HNDECL HNAllLaws.Equation67953691_implies_Equation42323216 equational_theories.HNAllLaws.Batch18
+HNDECL HNAllLaws.Equation42323216_implies_Equation69581778 equational_theories.HNAllLaws.Batch06
+HNDECL HNAllLaws.Equation42323216_implies_Equation113068011 equational_theories.HNAllLaws.Batch12
+HNDECL HNAllLaws.Equation113068011_implies_Equation42323216 equational_theories.HNAllLaws.Batch12
+HNDECL HNAllLaws.Equation42323216_implies_Equation105877422 equational_theories.HNAllLaws.Batch19
+HNDECL HNAllLaws.Equation68653865_implies_Equation42323216 equational_theories.HNAllLaws.Batch05
+HNDECL HNAllLaws.Equation122355125_implies_Equation42323216 equational_theories.HNAllLaws.Batch14
+HNDECL HNAllLaws.Equation69577454_implies_Equation42323216 equational_theories.HNAllLaws.Recovery01
+HNDECL HNAllLaws.Equation149955913_implies_Equation42323216 equational_theories.HNAllLaws.Recovery04
+HNDECL HNAllLaws.Equation58131745_implies_Equation42323216 equational_theories.HNAllLaws.Batch03
+HNDECL HNAllLaws.Equation68189965_implies_Equation42323216 equational_theories.HNAllLaws.Recovery01
+HNDECL HNAllLaws.Equation102402975_implies_Equation42323216 equational_theories.HNAllLaws.Batch10
+HNDECL HNAllLaws.Equation163869006_implies_Equation42323216 equational_theories.HNAllLaws.Forward163869006
+HNDECL HNAllLaws.Equation42323216_implies_Equation58131718 equational_theories.HNAllLaws.Batch03
+HNDECL HNAllLaws.Equation147980911_implies_Equation42323216 equational_theories.HNAllLaws.Batch16
+HNDECL HNAllLaws.Equation42323216_implies_Equation149955907 equational_theories.HNAllLaws.Batch17
+HNDECL HNAllLaws.Equation42323216_implies_Equation73300470 equational_theories.HNAllLaws.Batch08
+HNDECL HNAllLaws.Equation48273989_implies_Equation42323216 equational_theories.HNAllLaws.Batch03
+HNDECL HNAllLaws.Equation69581832_implies_Equation42323216 equational_theories.HNAllLaws.Batch06
+HNDECL HNAllLaws.Equation42323216_implies_Equation48217845 equational_theories.HNAllLaws.Batch02
+HNDECL HNAllLaws.Equation105882007_implies_Equation42323216 equational_theories.HNAllLaws.Batch12
+HNDECL HNAllLaws.Equation75667496_implies_Equation42323216 equational_theories.HNAllLaws.Batch08
+HNDECL HNAllLaws.Equation42323216_implies_Equation149955111 equational_theories.HNAllLaws.Batch17
+HNDECL HNAllLaws.Equation126414357_implies_Equation42323216 equational_theories.HNAllLaws.Batch15
+HNDECL HNAllLaws.Equation105881069_implies_Equation42323216 equational_theories.HNAllLaws.Recovery03
+HNDECL HNAllLaws.Equation105882220_implies_Equation42323216 equational_theories.HNAllLaws.Batch12
+HNDECL HNAllLaws.Equation73186121_implies_Equation42323216 equational_theories.HNAllLaws.Batch07
+HNDECL HNAllLaws.Equation42323216_implies_Equation58131773 equational_theories.HNAllLaws.Batch03
+HNDECL HNAllLaws.Equation73180065_implies_Equation42323216 equational_theories.HNAllLaws.Recovery02
+HNDECL HNAllLaws.Equation147980249_implies_Equation42323216 equational_theories.HNAllLaws.Batch16
+HNDECL HNAllLaws.Equation157254554_implies_Equation42323216 equational_theories.HNAllLaws.Batch17
+HNDECL HNAllLaws.Equation102401815_implies_Equation42323216 equational_theories.HNAllLaws.Recovery03
+HNDECL HNAllLaws.Equation129428290_implies_Equation42323216 equational_theories.HNAllLaws.Batch20
+HNDECL HNAllLaws.Equation68185686_implies_Equation42323216 equational_theories.HNAllLaws.Recovery01
+HNDECL HNAllLaws.Equation90206751_implies_Equation42323216 equational_theories.HNAllLaws.Forward90206751
+HNDECL HNAllLaws.Equation42323216_implies_Equation149955500 equational_theories.HNAllLaws.Batch17
+HNDECL HNAllLaws.Equation42323216_implies_Equation102755340 equational_theories.HNAllLaws.Batch11
+HNDECL HNAllLaws.Equation149955925_implies_Equation42323216 equational_theories.HNAllLaws.Batch17
+HNDECL HNAllLaws.Equation42323216_implies_Equation105877516 equational_theories.HNAllLaws.Batch11
+HNDECL HNAllLaws.Equation42323216_implies_Equation122699868 equational_theories.HNAllLaws.Batch14
+HNDECL HNAllLaws.Equation42323216_implies_Equation122705861 equational_theories.HNAllLaws.Batch14
+HNDECL HNAllLaws.Equation89182328_implies_Equation42323216 equational_theories.HNAllLaws.Batch09
+HNDECL HNAllLaws.Equation42323216_implies_Equation149955925 equational_theories.HNAllLaws.Batch17
+HNDECL HNAllLaws.Equation42323216_implies_Equation42358811 equational_theories.HNAllLaws.Batch01
+HNDECL HNAllLaws.Equation67958395_implies_Equation42323216 equational_theories.HNAllLaws.Batch04
+HNDECL HNAllLaws.Equation42323216_implies_Equation42323432 equational_theories.HNAllLaws.Batch01
+HNDECL HNAllLaws.Equation42323216_implies_Equation89188239 equational_theories.HNAllLaws.Batch09
+HNDECL HNAllLaws.Equation90263396_implies_Equation42323216 equational_theories.HNAllLaws.Recovery05
+HNDECL HNAllLaws.Equation42323216_implies_Equation68189903 equational_theories.HNAllLaws.Batch04
+HNDECL HNAllLaws.Equation110520065_implies_Equation42323216 equational_theories.HNAllLaws.Batch12
+HNDECL HNAllLaws.Equation42323216_implies_Equation44445959 equational_theories.HNAllLaws.Batch02
+HNDECL HNAllLaws.Equation42323216_implies_Equation121886596 equational_theories.HNAllLaws.Batch14
+HNDECL HNAllLaws.Equation42323216_implies_Equation149948639 equational_theories.HNAllLaws.Batch17
+HNDECL HNAllLaws.Equation42323216_implies_Equation73210913 equational_theories.HNAllLaws.Batch07
+HNDECL HNAllLaws.Equation42323216_implies_Equation147979351 equational_theories.HNAllLaws.Batch16
+HNDECL HNAllLaws.Equation42323216_implies_Equation67958182 equational_theories.HNAllLaws.Batch04
+HNDECL HNAllLaws.Equation67958182_implies_Equation42323216 equational_theories.HNAllLaws.Recovery01
+HNDECL HNAllLaws.Equation102402594_implies_Equation42323216 equational_theories.HNAllLaws.Batch10
+HNDECL HNAllLaws.Equation121885893_implies_Equation42323216 equational_theories.HNAllLaws.Batch13
+HNDECL HNAllLaws.Equation48273536_implies_Equation42323216 equational_theories.HNAllLaws.Batch02
+HNDECL HNAllLaws.Equation68189996_implies_Equation42323216 equational_theories.HNAllLaws.Recovery01
+HNDECL HNAllLaws.Equation68189903_implies_Equation42323216 equational_theories.HNAllLaws.Recovery01
+HNDECL HNAllLaws.Equation113072321_implies_Equation42323216 equational_theories.HNAllLaws.Batch13
+HNDECL HNAllLaws.Equation42323216_implies_Equation90271271 equational_theories.HNAllLaws.Batch10
+HNDECL HNAllLaws.Equation42323216_implies_Equation122355028 equational_theories.HNAllLaws.Batch14
+HNDECL HNAllLaws.Equation42323216_implies_Equation44446458 equational_theories.HNAllLaws.Batch02
+HNDECL HNAllLaws.Equation42323216_implies_Equation68185686 equational_theories.HNAllLaws.Batch04
+HNDECL HNAllLaws.Equation42323216_implies_Equation71558182 equational_theories.HNAllLaws.Batch06
+HNDECL HNAllLaws.Equation42323216_implies_Equation121886561 equational_theories.HNAllLaws.Batch13
+HNDECL HNAllLaws.Equation71557731_implies_Equation42323216 equational_theories.HNAllLaws.Forward71557731
+HNDECL HNAllLaws.Equation149955500_implies_Equation42323216 equational_theories.HNAllLaws.Batch17
+HNDECL HNAllLaws.Equation105881840_implies_Equation42323216 equational_theories.HNAllLaws.Batch12
+HNDECL HNAllLaws.Equation42323216_implies_Equation70970200 equational_theories.HNAllLaws.Batch06
+HNDECL HNAllLaws.Equation163875310_implies_Equation42323216 equational_theories.HNAllLaws.Recovery05
+HNDECL HNAllLaws.Equation42323216_implies_Equation69581164 equational_theories.HNAllLaws.Batch05
+HNDECL HNAllLaws.Equation42323216_implies_Equation126413906 equational_theories.HNAllLaws.Batch15
+HNDECL HNAllLaws.Equation42323216_implies_Equation110520844 equational_theories.HNAllLaws.Batch12
+HNDECL HNAllLaws.Equation44446423_implies_Equation42323216 equational_theories.HNAllLaws.Batch02
+HNDECL HNAllLaws.Equation75621653_implies_Equation42323216 equational_theories.HNAllLaws.Batch08
+HNDECL HNAllLaws.Equation42323216_implies_Equation121882187 equational_theories.HNAllLaws.Batch13
+HNDECL HNAllLaws.Equation48272890_implies_Equation42323216 equational_theories.HNAllLaws.Recovery01
+HNDECL HNAllLaws.Equation42323216_implies_Equation48273989 equational_theories.HNAllLaws.Batch03
+HNDECL HNAllLaws.Equation58130628_implies_Equation42323216 equational_theories.HNAllLaws.Batch03
+HNDECL HNAllLaws.Equation149948457_implies_Equation42323216 equational_theories.HNAllLaws.Recovery04
+HNDECL HNAllLaws.Equation42323216_implies_Equation73173204 equational_theories.HNAllLaws.Batch07
+HNDECL HNAllLaws.Equation42323216_implies_Equation126414357 equational_theories.HNAllLaws.Batch15
+HNDECL HNAllLaws.Equation90276806_implies_Equation42323216 equational_theories.HNAllLaws.Recovery03
+HNDECL HNAllLaws.Equation42323216_implies_Equation147979800 equational_theories.HNAllLaws.Batch16
+HNDECL HNAllLaws.Equation42302946_implies_Equation42323216 equational_theories.HNAllLaws.Batch01
+HNDECL HNAllLaws.Equation129417142_implies_Equation42323216 equational_theories.HNAllLaws.Recovery04
+HNDECL HNAllLaws.Equation42323216_implies_Equation147976245 equational_theories.HNAllLaws.Batch16
+HNDECL HNAllLaws.Equation113071420_implies_Equation42323216 equational_theories.HNAllLaws.Batch13
+HNDECL HNAllLaws.Equation42323216_implies_Equation73231955 equational_theories.HNAllLaws.Batch08
+HNDECL HNAllLaws.Equation42323216_implies_Equation48272890 equational_theories.HNAllLaws.Batch02
+HNDECL HNAllLaws.Equation42323216_implies_Equation122696042 equational_theories.HNAllLaws.Batch14
+HNDECL HNAllLaws.Equation42323216_implies_Equation110521225 equational_theories.HNAllLaws.Batch12
+HNDECL HNAllLaws.Equation73173204_implies_Equation42323216 equational_theories.HNAllLaws.Batch07
+HNDECL HNAllLaws.Equation73231927_implies_Equation42323216 equational_theories.HNAllLaws.Batch07
+HNDECL HNAllLaws.Equation102402260_implies_Equation42323216 equational_theories.HNAllLaws.Batch10
+HNDECL HNAllLaws.Equation110520442_implies_Equation42323216 equational_theories.HNAllLaws.Recovery03
+HNDECL HNAllLaws.Equation67957848_implies_Equation42323216 equational_theories.HNAllLaws.Batch04
+HNDECL HNAllLaws.Equation90290863_implies_Equation42323216 equational_theories.HNAllLaws.Batch10
+HNDECL HNAllLaws.Equation157258878_implies_Equation42323216 equational_theories.HNAllLaws.Batch20
+HNDECL HNAllLaws.Equation42323216_implies_Equation48273390 equational_theories.HNAllLaws.Batch18
+HNDECL HNAllLaws.Equation102755257_implies_Equation42323216 equational_theories.HNAllLaws.Batch11
+HNDECL HNAllLaws.Equation42323216_implies_Equation110520442 equational_theories.HNAllLaws.Batch12
+HNDECL HNAllLaws.Equation73287395_implies_Equation42323216 equational_theories.HNAllLaws.Forward73287395
+HNDECL HNAllLaws.Equation42323216_implies_Equation89182328 equational_theories.HNAllLaws.Batch09
+HNDECL HNAllLaws.Equation42323216_implies_Equation73173015 equational_theories.HNAllLaws.Batch19
+HNDECL HNAllLaws.Equation113072290_implies_Equation42323216 equational_theories.HNAllLaws.Batch13
+HNDECL HNAllLaws.Equation42323216_implies_Equation90265736 equational_theories.HNAllLaws.Batch19
+HNDECL HNAllLaws.Equation89188156_implies_Equation42323216 equational_theories.HNAllLaws.Batch09
+HNDECL HNAllLaws.Equation42323216_implies_Equation89176740 equational_theories.HNAllLaws.Batch09
+HNDECL HNAllLaws.Equation42323216_implies_Equation58130179 equational_theories.HNAllLaws.Batch03
+HNDECL HNAllLaws.Equation42323216_implies_Equation68189996 equational_theories.HNAllLaws.Batch05
+HNDECL HNAllLaws.Equation42323216_implies_Equation110520510 equational_theories.HNAllLaws.Batch12
+HNDECL HNAllLaws.Equation42323216_implies_Equation73288447 equational_theories.HNAllLaws.Batch19
+HNDECL HNAllLaws.Equation42359145_implies_Equation42323216 equational_theories.HNAllLaws.Batch01
+HNDECL HNAllLaws.Equation42323216_implies_Equation73287395 equational_theories.HNAllLaws.Batch08
+HNDECL HNAllLaws.Equation42323216_implies_Equation73285871 equational_theories.HNAllLaws.Batch19
+HNDECL HNAllLaws.Equation125134008_implies_Equation42323216 equational_theories.HNAllLaws.Batch15
+HNDECL HNAllLaws.Equation110521225_implies_Equation42323216 equational_theories.HNAllLaws.Batch12
+HNDECL HNAllLaws.Equation42323216_implies_Equation90206751 equational_theories.HNAllLaws.Batch19
+HNDECL HNAllLaws.Equation42323216_implies_Equation89177565 equational_theories.HNAllLaws.Batch19
+HNDECL HNAllLaws.Equation73198517_implies_Equation42323216 equational_theories.HNAllLaws.Batch07
+HNDECL HNAllLaws.Equation42323216_implies_Equation69581861 equational_theories.HNAllLaws.Batch06
+HNDECL HNAllLaws.Equation42323216_implies_Equation129428290 equational_theories.HNAllLaws.Batch20
+HNDECL HNAllLaws.Equation122355028_implies_Equation42323216 equational_theories.HNAllLaws.Batch14
+HNDECL HNAllLaws.Equation42323216_implies_Equation105881673 equational_theories.HNAllLaws.Batch11
+HNDECL HNAllLaws.Equation42323216_implies_Equation125133544 equational_theories.HNAllLaws.Batch15
+HNDECL HNAllLaws.Equation73299635_implies_Equation42323216 equational_theories.HNAllLaws.Forward73299635
+HNDECL HNAllLaws.Equation73180499_implies_Equation42323216 equational_theories.HNAllLaws.Batch07
+HNDECL HNAllLaws.Equation70973958_implies_Equation42323216 equational_theories.HNAllLaws.Batch06
+HNDECL HNAllLaws.Equation102747350_implies_Equation42323216 equational_theories.HNAllLaws.Batch11
+HNDECL HNAllLaws.Equation42323216_implies_Equation129428374 equational_theories.HNAllLaws.Batch16
+HNDECL HNAllLaws.Equation42323216_implies_Equation42358644 equational_theories.HNAllLaws.Batch01
+HNDECL HNAllLaws.Equation122699868_implies_Equation42323216 equational_theories.HNAllLaws.Batch14
+HNDECL HNAllLaws.Equation42323216_implies_Equation121885893 equational_theories.HNAllLaws.Batch13
+HNDECL HNAllLaws.Equation42323216_implies_Equation67958015 equational_theories.HNAllLaws.Batch04
+HNDECL HNAllLaws.Equation70978190_implies_Equation42323216 equational_theories.HNAllLaws.Batch06
+HNDECL HNAllLaws.Equation42323216_implies_Equation58095929 equational_theories.HNAllLaws.Batch03
+HNDECL HNAllLaws.Equation163876945_implies_Equation42323216 equational_theories.HNAllLaws.Batch18
+HNDECL HNAllLaws.Equation68189095_implies_Equation42323216 equational_theories.HNAllLaws.Batch04
+HNDECL HNAllLaws.Equation157258932_implies_Equation42323216 equational_theories.HNAllLaws.Batch20
+HNDECL HNAllLaws.Equation42323216_implies_Equation73290663 equational_theories.HNAllLaws.Batch08
+HNDECL HNAllLaws.Equation42323216_implies_Equation129427940 equational_theories.HNAllLaws.Batch15
+HNDECL HNAllLaws.Equation67958015_implies_Equation42323216 equational_theories.HNAllLaws.Batch04
+HNDECL HNAllLaws.Equation42323216_implies_Equation163867138 equational_theories.HNAllLaws.Batch18
+HNDECL HNAllLaws.Equation42323216_implies_Equation89184615 equational_theories.HNAllLaws.Batch09
+HNDECL HNAllLaws.Equation42323216_implies_Equation113072321 equational_theories.HNAllLaws.Batch13
+HNDECL HNAllLaws.Equation73292531_implies_Equation42323216 equational_theories.HNAllLaws.RecoveryFinite
+HNDECL HNAllLaws.Equation42323216_implies_Equation113072290 equational_theories.HNAllLaws.Batch13
+HNDECL HNAllLaws.Equation58131773_implies_Equation42323216 equational_theories.HNAllLaws.Batch03
+HNDECL HNAllLaws.Equation147976245_implies_Equation42323216 equational_theories.HNAllLaws.Batch16
+HNDECL HNAllLaws.Equation42323216_implies_Equation163863870 equational_theories.HNAllLaws.Batch18
+HNDECL HNAllLaws.Equation89188239_implies_Equation42323216 equational_theories.HNAllLaws.Batch09
+HNDECL HNAllLaws.Equation42323216_implies_Equation69581832 equational_theories.HNAllLaws.Batch06
+HNDECL HNAllLaws.Equation73298835_implies_Equation42323216 equational_theories.HNAllLaws.Recovery02
+HNDECL HNAllLaws.Equation42323216_implies_Equation129421079 equational_theories.HNAllLaws.Batch15
+HNDECL HNAllLaws.Equation89177565_implies_Equation42323216 equational_theories.HNAllLaws.Batch19
+HNDECL HNAllLaws.Equation42323216_implies_Equation163875310 equational_theories.HNAllLaws.Batch18
+HNDECL HNAllLaws.Equation42323216_implies_Equation157258932 equational_theories.HNAllLaws.Batch20
+HNDECL HNAllLaws.Equation69581778_implies_Equation42323216 equational_theories.HNAllLaws.Recovery02
+HNDECL HNAllLaws.Equation42323216_implies_Equation105882220 equational_theories.HNAllLaws.Batch12
+HNDECL HNAllLaws.Equation42323216_implies_Equation71553983 equational_theories.HNAllLaws.Batch18
+HNDECL HNAllLaws.Equation42323216_implies_Equation129428317 equational_theories.HNAllLaws.Batch15
+HNDECL HNAllLaws.Equation48217845_implies_Equation42323216 equational_theories.HNAllLaws.Batch02
+HNDECL HNAllLaws.Equation42323216_implies_Equation121886499 equational_theories.HNAllLaws.Batch13
+HNDECL HNAllLaws.Equation42358811_implies_Equation42323216 equational_theories.HNAllLaws.Batch01
+HNDECL HNAllLaws.Equation42302852_implies_Equation42323216 equational_theories.HNAllLaws.PilotA
+HNDECL HNAllLaws.Equation42323216_implies_Equation73292531 equational_theories.HNAllLaws.Batch19
+HNDECL HNAllLaws.Equation42323216_implies_Equation42302946 equational_theories.HNAllLaws.Batch01
+HNDECL HNAllLaws.Equation69580266_implies_Equation42323216 equational_theories.HNAllLaws.Batch05
+HNDECL HNAllLaws.Equation42323216_implies_Equation44446361 equational_theories.HNAllLaws.Batch02
+HNDECL HNAllLaws.Equation42323216_implies_Equation44390541 equational_theories.HNAllLaws.Batch02
+HNDECL HNAllLaws.Equation42323216_implies_Equation102755257 equational_theories.HNAllLaws.Batch11
+HNDECL HNAllLaws.Equation42323216_implies_Equation157258961 equational_theories.HNAllLaws.Batch18
+HNDECL HNAllLaws.Equation121886561_implies_Equation42323216 equational_theories.HNAllLaws.Batch13
+HNDECL HNAllLaws.Equation102398486_implies_Equation42323216 equational_theories.HNAllLaws.Batch10
+HNDECL HNAllLaws.Equation58075659_implies_Equation42323216 equational_theories.HNAllLaws.Batch03
+HNDECL HNAllLaws.Equation42323216_implies_Equation68189095 equational_theories.HNAllLaws.Batch04
+HNDECL HNAllLaws.Equation42323216_implies_Equation122704164 equational_theories.HNAllLaws.Batch14
+HNDECL HNAllLaws.Equation129420890_implies_Equation42323216 equational_theories.HNAllLaws.Batch20
+HNDECL HNAllLaws.Equation42358580_implies_Equation42323216 equational_theories.HNAllLaws.Batch01
+HNDECL HNAllLaws.Equation42323216_implies_Equation102744082 equational_theories.HNAllLaws.Batch11
+HNDECL HNAllLaws.Equation42323216_implies_Equation42359145 equational_theories.HNAllLaws.Batch01
+HNDECL HNAllLaws.Equation42323216_implies_Equation102401815 equational_theories.HNAllLaws.Batch10
+HNDECL HNAllLaws.Equation157257366_implies_Equation42323216 equational_theories.HNAllLaws.Batch17
+HNDECL HNAllLaws.Equation125133544_implies_Equation42323216 equational_theories.HNAllLaws.Recovery04
+HNDECL HNAllLaws.Equation42323216_implies_Equation105881506 equational_theories.HNAllLaws.Batch11
+HNDECL HNAllLaws.Equation42323216_implies_Equation163869006 equational_theories.HNAllLaws.Batch18
+HNDECL HNAllLaws.Equation121886596_implies_Equation42323216 equational_theories.HNAllLaws.Batch14
+HNDECL HNAllLaws.Equation42323216_implies_Equation73298835 equational_theories.HNAllLaws.Batch08
+HNDECL HNAllLaws.Equation68190031_implies_Equation42323216 equational_theories.HNAllLaws.Batch05
+HNDECL HNAllLaws.Equation42323216_implies_Equation68653446 equational_theories.HNAllLaws.Batch05
+HNDECL HNAllLaws.Equation42323216_implies_Equation68190031 equational_theories.HNAllLaws.Batch05
+HNDECL HNAllLaws.Equation44390541_implies_Equation42323216 equational_theories.HNAllLaws.Batch02
+HNDECL HNAllLaws.Equation42323216_implies_Equation129416953 equational_theories.HNAllLaws.Batch20
+HNDECL HNAllLaws.Equation42323216_implies_Equation67958395 equational_theories.HNAllLaws.Batch04
+HNDECL HNAllLaws.Equation89188210_implies_Equation42323216 equational_theories.HNAllLaws.Batch09
+HNDECL HNAllLaws.Equation58131718_implies_Equation42323216 equational_theories.HNAllLaws.Batch03
+HNDECL HNAllLaws.Equation69581164_implies_Equation42323216 equational_theories.HNAllLaws.Batch05
+HNDECL HNAllLaws.Equation42323216_implies_Equation102398486 equational_theories.HNAllLaws.Batch10
+HNDECL HNAllLaws.Equation42323216_implies_Equation105881069 equational_theories.HNAllLaws.Batch11
+HNDECL HNAllLaws.Equation42323216_implies_Equation73180499 equational_theories.HNAllLaws.Batch07
+HNDECL HNAllLaws.Equation42323216_implies_Equation105881840 equational_theories.HNAllLaws.Batch12
+HNDECL HNAllLaws.Equation73285871_implies_Equation42323216 equational_theories.HNAllLaws.Forward73285871
+HNDECL HNAllLaws.Equation42323216_implies_Equation147980899 equational_theories.HNAllLaws.Batch16
+HNDECL HNAllLaws.Equation42323216_implies_Equation129417142 equational_theories.HNAllLaws.Batch15
+HNDECL HNAllLaws.Equation68653719_implies_Equation42323216 equational_theories.HNAllLaws.Recovery01
+HNDECL HNAllLaws.Equation42323216_implies_Equation147980249 equational_theories.HNAllLaws.Batch16
+HNDECL HNAllLaws.Equation42323216_implies_Equation90209038 equational_theories.HNAllLaws.Batch19
+HNDECL HNAllLaws.Equation149955111_implies_Equation42323216 equational_theories.HNAllLaws.Recovery04
+HNDECL HNAllLaws.Equation42323216_implies_Equation90252914 equational_theories.HNAllLaws.Batch09
+HNDECL HNAllLaws.Equation42323216_implies_Equation157257366 equational_theories.HNAllLaws.Batch17
+HNDECL HNAllLaws.Equation68653446_implies_Equation42323216 equational_theories.HNAllLaws.Recovery01
+HNDECL HNAllLaws.Equation129416953_implies_Equation42323216 equational_theories.HNAllLaws.Batch20
+HNDECL HNAllLaws.Equation42358978_implies_Equation42323216 equational_theories.HNAllLaws.Batch01
+HNDECL HNAllLaws.Equation42323216_implies_Equation73294472 equational_theories.HNAllLaws.Batch08
+HNDECL HNAllLaws.Equation90271271_implies_Equation42323216 equational_theories.HNAllLaws.Recovery03
+HNDECL HNAllLaws.Equation42323216_implies_Equation44410811 equational_theories.HNAllLaws.Batch02
+HNDECL HNAllLaws.Equation121886499_implies_Equation42323216 equational_theories.HNAllLaws.Batch13
+HNDECL HNAllLaws.Equation42323216_implies_Equation68653719 equational_theories.HNAllLaws.Batch05
+HNDECL HNAllLaws.Equation163870947_implies_Equation42323216 equational_theories.HNAllLaws.Batch18
+HNDECL HNAllLaws.Equation42323216_implies_Equation44446423 equational_theories.HNAllLaws.Batch02
+HNDECL HNAllLaws.Equation42323216_implies_Equation125133690 equational_theories.HNAllLaws.Batch15
+HNDECL HNAllLaws.Equation42323216_implies_Equation71557731 equational_theories.HNAllLaws.Batch06
+HNDECL HNAllLaws.Equation42323432_implies_Equation42323216 equational_theories.HNAllLaws.Batch01
+HNDECL HNAllLaws.Equation42323216_implies_Equation113071420 equational_theories.HNAllLaws.Batch13
+HNDECL HNAllLaws.Equation105881506_implies_Equation42323216 equational_theories.HNAllLaws.Forward105881506
+HNDECL HNAllLaws.Equation42323216_implies_Equation163876945 equational_theories.HNAllLaws.Batch18
+HNDECL HNAllLaws.Equation147979800_implies_Equation42323216 equational_theories.HNAllLaws.Batch16
+HNDECL HNAllLaws.Equation42323216_implies_Equation149944702 equational_theories.HNAllLaws.Batch16
+HNDECL HNAllLaws.Equation42359357_implies_Equation42323216 equational_theories.HNAllLaws.Batch01
+HNDECL HNAllLaws.Equation73290663_implies_Equation42323216 equational_theories.HNAllLaws.Forward73290663
+HNDECL HNAllLaws.Equation71558182_implies_Equation42323216 equational_theories.HNAllLaws.Batch06
+HNDECL HNAllLaws.Equation73169267_implies_Equation42323216 equational_theories.HNAllLaws.Recovery02
+HNDECL HNAllLaws.Equation113072356_implies_Equation42323216 equational_theories.HNAllLaws.Batch13
+HNDECL HNAllLaws.Equation42323216_iff_Equation42323216 equational_theories.HNAllLaws.Batch01
+HNDECL HNAllLaws.Equation42323216_implies_Equation122350887 equational_theories.HNAllLaws.Batch14
+HNDECL HNAllLaws.Equation42323216_implies_Equation90263396 equational_theories.HNAllLaws.Batch10
+HNDECL HNAllLaws.Equation113072228_implies_Equation42323216 equational_theories.HNAllLaws.Batch13
+HNDECL HNAllLaws.Equation42323216_implies_Equation102751108 equational_theories.HNAllLaws.Batch11
+HNDECL HNAllLaws.Equation42323216_implies_Equation110520065 equational_theories.HNAllLaws.Batch12
+HNDECL HNAllLaws.Equation73288447_implies_Equation42323216 equational_theories.HNAllLaws.Forward73288447
+HNDECL HNAllLaws.Equation73294472_implies_Equation42323216 equational_theories.HNAllLaws.Batch08
+HNDECL HNAllLaws.Equation42323216_implies_Equation102402260 equational_theories.HNAllLaws.Batch10
+HNDECL HNAllLaws.Equation42323216_implies_Equation90290863 equational_theories.HNAllLaws.Batch10
+HNDECL HNAllLaws.Equation147976527_implies_Equation42323216 equational_theories.HNAllLaws.Recovery04
+HNDECL HNAllLaws.Equation42323216_implies_Equation75621653 equational_theories.HNAllLaws.Batch08
+HNDECL HNAllLaws.Equation42323216_implies_Equation90214894 equational_theories.HNAllLaws.Batch19
+HNDECL HNAllLaws.Equation42323216_implies_Equation89178865 equational_theories.HNAllLaws.Batch09
+HNDECL HNAllLaws.Equation42323216_implies_Equation42302852 equational_theories.HNAllLaws.PilotA
+HNDECL HNAllLaws.Equation58095929_implies_Equation42323216 equational_theories.HNAllLaws.Batch03
+HNDECL HNAllLaws.Equation42323216_implies_Equation73231927 equational_theories.HNAllLaws.Batch07
+HNDECL HNAllLaws.Equation58130179_implies_Equation42323216 equational_theories.HNAllLaws.Batch03
+HNDECL HNAllLaws.Equation42323216_implies_Equation102402594 equational_theories.HNAllLaws.Batch10
+HNDECL HNAllLaws.Equation42323216_implies_Equation42358978 equational_theories.HNAllLaws.Batch01
+HNDECL HNAllLaws.Equation42323216_implies_Equation75667496 equational_theories.HNAllLaws.Batch08
+HNDECL HNAllLaws.Equation42323216_implies_Equation48273536 equational_theories.HNAllLaws.Batch02
+HNDECL HNAllLaws.Equation157258961_implies_Equation42323216 equational_theories.HNAllLaws.Batch18
+HNDECL HNAllLaws.Equation42323216_implies_Equation129427563 equational_theories.HNAllLaws.Batch20
+HNDECL HNAllLaws.Equation122704989_implies_Equation42323216 equational_theories.HNAllLaws.Recovery03
+HNDECL HNAllLaws.Equation42323216_implies_Equation102747350 equational_theories.HNAllLaws.Batch11
+HNDECL HNAllLaws.Equation42303162_implies_Equation42323216 equational_theories.HNAllLaws.PilotA
+HNDECL HNAllLaws.Equation44445959_implies_Equation42323216 equational_theories.HNAllLaws.Batch02
+HNDECL HNAllLaws.Equation68653573_implies_Equation42323216 equational_theories.HNAllLaws.Recovery01
+HNDECL HNAllLaws.Equation73300470_implies_Equation42323216 equational_theories.HNAllLaws.Recovery02
+HNDECL HNAllLaws.Equation122705861_implies_Equation42323216 equational_theories.HNAllLaws.Batch14
+HNDECL HNAllLaws.Equation129427563_implies_Equation42323216 equational_theories.HNAllLaws.Batch20
+HNDECL HNAllLaws.Equation42323216_implies_Equation69580266 equational_theories.HNAllLaws.Batch05
+HNDECL HNAllLaws.Equation110520510_implies_Equation42323216 equational_theories.HNAllLaws.Batch12
+HNDECL HNAllLaws.Equation42323216_implies_Equation157258878 equational_theories.HNAllLaws.Batch20
+HNDECL HNAllLaws.Equation42323216_implies_Equation113072228 equational_theories.HNAllLaws.Batch13
+HNDECL HNAllLaws.Equation44446458_implies_Equation42323216 equational_theories.HNAllLaws.Batch02
+HNDECL HNAllLaws.Equation73180415_implies_Equation42323216 equational_theories.HNAllLaws.Recovery02
+HNDECL HNAllLaws.Equation42323216_implies_Equation69577454 equational_theories.HNAllLaws.Batch05
+HNDECL HNAllLaws.Equation105877516_implies_Equation42323216 equational_theories.HNAllLaws.Batch11
+HNDECL HNAllLaws.Equation73210913_implies_Equation42323216 equational_theories.HNAllLaws.Batch07
+HNDECL HNAllLaws.Equation73180442_implies_Equation42323216 equational_theories.HNAllLaws.Recovery02
+HNDECL HNAllLaws.Equation121884995_implies_Equation42323216 equational_theories.HNAllLaws.Batch13
+HNDECL HNAllLaws.Equation48273682_implies_Equation42323216 equational_theories.HNAllLaws.Batch03
+HNDECL HNAllLaws.Equation105877732_implies_Equation42323216 equational_theories.HNAllLaws.Batch11
+HNDECL HNAllLaws.Equation90214894_implies_Equation42323216 equational_theories.HNAllLaws.Forward90214894
+HNDECL HNAllLaws.Equation42323216_implies_Equation147980911 equational_theories.HNAllLaws.Batch16
+HNDECL HNAllLaws.Equation42323216_implies_Equation73186121 equational_theories.HNAllLaws.Batch07
+HNDECL HNAllLaws.Equation42323216_implies_Equation163870947 equational_theories.HNAllLaws.Batch18
+HNDECL HNAllLaws.Equation42323216_implies_Equation147980917 equational_theories.HNAllLaws.Batch16
+HNDECL HNAllLaws.Equation42323216_implies_Equation67957681 equational_theories.HNAllLaws.Batch04
+HNDECL HNAllLaws.Equation105881673_implies_Equation42323216 equational_theories.HNAllLaws.Batch11
+HNDECL HNAllLaws.Equation42323216_implies_Equation67953691 equational_theories.HNAllLaws.Batch18
+HNDECL HNAllLaws.Equation67953597_implies_Equation42323216 equational_theories.HNAllLaws.PilotB
+HNDECL HNAllLaws.Equation90265736_implies_Equation42323216 equational_theories.HNAllLaws.Batch19
+HNDECL HNAllLaws.Equation42323216_implies_Equation70978190 equational_theories.HNAllLaws.Batch06
+HNDECL HNAllLaws.Equation110520844_implies_Equation42323216 equational_theories.HNAllLaws.Recovery03
+HNDECL HNAllLaws.Equation42323216_implies_Equation68654183 equational_theories.HNAllLaws.Batch05
+HNDECL HNAllLaws.Equation122350887_implies_Equation42323216 equational_theories.HNAllLaws.Batch14
+HNDECL HNAllLaws.Equation42323216_implies_Equation157258264 equational_theories.HNAllLaws.Batch17
+HNDECL HNAllLaws.Equation42323216_implies_Equation89188210 equational_theories.HNAllLaws.Batch09
+HNDECL HNAllLaws.Equation42323216_implies_Equation73169267 equational_theories.HNAllLaws.Batch06
+HNDECL HNAllLaws.Equation70978107_implies_Equation42323216 equational_theories.HNAllLaws.Recovery02
+HNDECL HNAllLaws.Equation163867138_implies_Equation42323216 equational_theories.HNAllLaws.Batch18
+HNDECL HNAllLaws.Equation147980899_implies_Equation42323216 equational_theories.HNAllLaws.Recovery04
+HNDECL HNAllLaws.Equation42323216_implies_Equation70973958 equational_theories.HNAllLaws.Batch06
+HNDECL HNAllLaws.Equation42323216_implies_Equation73180065 equational_theories.HNAllLaws.Batch07
+HNDECL HNAllLaws.Equation42323216_implies_Equation73198517 equational_theories.HNAllLaws.Batch07
+HNDECL HNAllLaws.Equation42323216_implies_Equation73180442 equational_theories.HNAllLaws.Batch07
+HNDECL HNAllLaws.Equation42323216_implies_Equation75646445 equational_theories.HNAllLaws.Batch08
+HNDECL HNAllLaws.Equation42323216_implies_Equation126410158 equational_theories.HNAllLaws.Batch15
+HNDECL HNAllLaws.Equation102402761_implies_Equation42323216 equational_theories.HNAllLaws.Batch10
+'HNAllLaws.Equation102398486_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation102401815_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation102402260_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation102402594_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation102402761_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation102402975_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation102744082_implies_Equation42323216' does not depend on any axioms
+'HNAllLaws.Equation102747350_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation102751108_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation102755257_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation102755340_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation105877422_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation105877516_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation105877732_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation105881069_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation105881506_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation105881673_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation105881840_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation105882007_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation105882220_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation110519688_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation110520065_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation110520442_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation110520510_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation110520844_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation110521225_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation113068011_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation113071420_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation113072228_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation113072290_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation113072321_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation113072356_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation121882187_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation121884995_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation121885893_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation121886499_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation121886561_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation121886596_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation122350887_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation122355028_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation122355125_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation122696042_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation122699868_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation122704164_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation122704989_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation122705861_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation125133271_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation125133544_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation125133690_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation125134008_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation126410158_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation126413906_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation126414357_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation129416953_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation129417142_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation129420890_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation129421079_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation129427563_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation129427940_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation129428290_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation129428317_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation129428374_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation147976245_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation147976527_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation147979351_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation147979800_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation147980249_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation147980899_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation147980911_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation147980917_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation149944702_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation149948457_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation149948639_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation149955111_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation149955500_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation149955907_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation149955913_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation149955925_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation157254554_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation157257366_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation157258264_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation157258878_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation157258932_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation157258961_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation163863870_implies_Equation42323216' does not depend on any axioms
+'HNAllLaws.Equation163867138_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation163869006_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation163870947_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation163875310_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation163876110_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation163876945_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42302852_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42302946_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42303162_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323122_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_iff_Equation42323216' does not depend on any axioms
+'HNAllLaws.Equation42323216_implies_Equation102398486' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation102401815' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation102402260' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation102402594' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation102402761' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation102402975' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation102744082' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation102747350' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation102751108' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation102755257' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation102755340' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation105877422' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation105877516' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation105877732' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation105881069' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation105881506' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation105881673' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation105881840' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation105882007' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation105882220' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation110519688' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation110520065' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation110520442' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation110520510' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation110520844' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation110521225' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation113068011' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation113071420' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation113072228' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation113072290' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation113072321' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation113072356' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation121882187' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation121884995' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation121885893' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation121886499' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation121886561' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation121886596' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation122350887' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation122355028' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation122355125' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation122696042' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation122699868' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation122704164' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation122704989' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation122705861' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation125133271' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation125133544' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation125133690' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation125134008' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation126410158' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation126413906' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation126414357' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation129416953' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation129417142' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation129420890' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation129421079' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation129427563' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation129427940' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation129428290' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation129428317' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation129428374' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation147976245' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation147976527' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation147979351' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation147979800' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation147980249' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation147980899' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation147980911' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation147980917' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation149944702' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation149948457' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation149948639' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation149955111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation149955500' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation149955907' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation149955913' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation149955925' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation157254554' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation157257366' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation157258264' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation157258878' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation157258932' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation157258961' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation163863870' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation163867138' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation163869006' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation163870947' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation163875310' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation163876110' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation163876945' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42302852' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42302946' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42303162' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42323122' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42323432' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42358580' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42358644' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42358811' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42358978' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42359145' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation42359357' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation44390541' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation44410811' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation44445959' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation44446330' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation44446361' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation44446423' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation44446458' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation48217845' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation48272890' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation48273390' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation48273536' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation48273682' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation48273989' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation58075659' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation58095929' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation58130179' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation58130628' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation58131718' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation58131745' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation58131773' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation67953597' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation67953691' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation67953907' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation67957244' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation67957681' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation67957848' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation67958015' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation67958182' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation67958395' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation68185686' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation68189095' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation68189903' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation68189965' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation68189996' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation68190031' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation68653446' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation68653573' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation68653719' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation68653865' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation68654183' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation69577454' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation69580266' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation69581164' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation69581778' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation69581832' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation69581861' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation70970200' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation70973958' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation70978107' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation70978190' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation71553983' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation71557731' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation71558182' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73169267' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73173015' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73173204' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73179688' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73180065' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73180415' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73180442' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73180499' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73186121' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73198517' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73210913' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73231927' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73231955' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73285871' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73287395' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73288447' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73290663' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73292531' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73294472' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73298835' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73299635' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation73300470' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation75621653' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation75646445' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation75667496' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation75667651' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation89176740' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation89177565' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation89178865' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation89180041' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation89182328' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation89184615' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation89188156' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation89188210' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation89188239' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation90206751' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation90209038' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation90214894' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation90252914' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation90263396' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation90265736' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation90271271' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation90276806' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323216_implies_Equation90290863' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42323432_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42358580_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42358644_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42358811_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42358978_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42359145_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation42359357_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation44390541_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation44410811_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation44445959_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation44446330_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation44446361_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation44446423_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation44446458_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation48217845_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation48272890_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation48273390_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation48273536_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation48273682_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation48273989_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation58075659_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation58095929_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation58130179_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation58130628_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation58131718_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation58131745_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation58131773_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation67953597_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation67953691_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation67953907_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation67957244_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation67957681_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation67957848_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation67958015_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation67958182_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation67958395_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68185686_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68189095_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68189903_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68189965_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68189996_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68190031_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68653446_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68653573_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68653719_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68653865_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation68654183_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation69577454_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation69580266_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation69581164_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation69581778_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation69581832_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation69581861_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation70970200_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation70973958_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation70978107_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation70978190_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation71553983_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation71557731_implies_Equation42323216' depends on axioms: [propext]
+'HNAllLaws.Equation71558182_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73169267_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73173015_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73173204_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73179688_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73180065_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73180415_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73180442_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73180499_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73186121_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73198517_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73210913_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73231927_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73231955_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73285871_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73287395_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73288447_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73290663_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73292531_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73294472_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73298835_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73299635_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation73300470_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation75621653_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation75646445_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation75667496_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation75667651_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation89176740_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation89177565_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation89178865_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation89180041_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation89182328_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation89184615_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation89188156_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation89188210_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation89188239_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation90206751_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation90209038_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation90214894_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation90252914_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation90263396_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation90265736_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation90271271_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation90276806_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HNAllLaws.Equation90290863_implies_Equation42323216' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Law102398486.models_iff' depends on axioms: [propext, Quot.sound]
+'Law102401815.models_iff' depends on axioms: [propext, Quot.sound]
+'Law102402260.models_iff' depends on axioms: [propext, Quot.sound]
+'Law102402594.models_iff' depends on axioms: [propext, Quot.sound]
+'Law102402761.models_iff' depends on axioms: [propext, Quot.sound]
+'Law102402975.models_iff' depends on axioms: [propext, Quot.sound]
+'Law102744082.models_iff' depends on axioms: [propext, Quot.sound]
+'Law102747350.models_iff' depends on axioms: [propext, Quot.sound]
+'Law102751108.models_iff' depends on axioms: [propext, Quot.sound]
+'Law102755257.models_iff' depends on axioms: [propext, Quot.sound]
+'Law102755340.models_iff' depends on axioms: [propext, Quot.sound]
+'Law105877422.models_iff' depends on axioms: [propext, Quot.sound]
+'Law105877516.models_iff' depends on axioms: [propext, Quot.sound]
+'Law105877732.models_iff' depends on axioms: [propext, Quot.sound]
+'Law105881069.models_iff' depends on axioms: [propext, Quot.sound]
+'Law105881506.models_iff' depends on axioms: [propext, Quot.sound]
+'Law105881673.models_iff' depends on axioms: [propext, Quot.sound]
+'Law105881840.models_iff' depends on axioms: [propext, Quot.sound]
+'Law105882007.models_iff' depends on axioms: [propext, Quot.sound]
+'Law105882220.models_iff' depends on axioms: [propext, Quot.sound]
+'Law110519688.models_iff' depends on axioms: [propext, Quot.sound]
+'Law110520065.models_iff' depends on axioms: [propext, Quot.sound]
+'Law110520442.models_iff' depends on axioms: [propext, Quot.sound]
+'Law110520510.models_iff' depends on axioms: [propext, Quot.sound]
+'Law110520844.models_iff' depends on axioms: [propext, Quot.sound]
+'Law110521225.models_iff' depends on axioms: [propext, Quot.sound]
+'Law113068011.models_iff' depends on axioms: [propext, Quot.sound]
+'Law113071420.models_iff' depends on axioms: [propext, Quot.sound]
+'Law113072228.models_iff' depends on axioms: [propext, Quot.sound]
+'Law113072290.models_iff' depends on axioms: [propext, Quot.sound]
+'Law113072321.models_iff' depends on axioms: [propext, Quot.sound]
+'Law113072356.models_iff' depends on axioms: [propext, Quot.sound]
+'Law121882187.models_iff' depends on axioms: [propext, Quot.sound]
+'Law121884995.models_iff' depends on axioms: [propext, Quot.sound]
+'Law121885893.models_iff' depends on axioms: [propext, Quot.sound]
+'Law121886499.models_iff' depends on axioms: [propext, Quot.sound]
+'Law121886561.models_iff' depends on axioms: [propext, Quot.sound]
+'Law121886596.models_iff' depends on axioms: [propext, Quot.sound]
+'Law122350887.models_iff' depends on axioms: [propext, Quot.sound]
+'Law122355028.models_iff' depends on axioms: [propext, Quot.sound]
+'Law122355125.models_iff' depends on axioms: [propext, Quot.sound]
+'Law122696042.models_iff' depends on axioms: [propext, Quot.sound]
+'Law122699868.models_iff' depends on axioms: [propext, Quot.sound]
+'Law122704164.models_iff' depends on axioms: [propext, Quot.sound]
+'Law122704989.models_iff' depends on axioms: [propext, Quot.sound]
+'Law122705861.models_iff' depends on axioms: [propext, Quot.sound]
+'Law125133271.models_iff' depends on axioms: [propext, Quot.sound]
+'Law125133544.models_iff' depends on axioms: [propext, Quot.sound]
+'Law125133690.models_iff' depends on axioms: [propext, Quot.sound]
+'Law125134008.models_iff' depends on axioms: [propext, Quot.sound]
+'Law126410158.models_iff' depends on axioms: [propext, Quot.sound]
+'Law126413906.models_iff' depends on axioms: [propext, Quot.sound]
+'Law126414357.models_iff' depends on axioms: [propext, Quot.sound]
+'Law129416953.models_iff' depends on axioms: [propext, Quot.sound]
+'Law129417142.models_iff' depends on axioms: [propext, Quot.sound]
+'Law129420890.models_iff' depends on axioms: [propext, Quot.sound]
+'Law129421079.models_iff' depends on axioms: [propext, Quot.sound]
+'Law129427563.models_iff' depends on axioms: [propext, Quot.sound]
+'Law129427940.models_iff' depends on axioms: [propext, Quot.sound]
+'Law129428290.models_iff' depends on axioms: [propext, Quot.sound]
+'Law129428317.models_iff' depends on axioms: [propext, Quot.sound]
+'Law129428374.models_iff' depends on axioms: [propext, Quot.sound]
+'Law147976245.models_iff' depends on axioms: [propext, Quot.sound]
+'Law147976527.models_iff' depends on axioms: [propext, Quot.sound]
+'Law147979351.models_iff' depends on axioms: [propext, Quot.sound]
+'Law147979800.models_iff' depends on axioms: [propext, Quot.sound]
+'Law147980249.models_iff' depends on axioms: [propext, Quot.sound]
+'Law147980899.models_iff' depends on axioms: [propext, Quot.sound]
+'Law147980911.models_iff' depends on axioms: [propext, Quot.sound]
+'Law147980917.models_iff' depends on axioms: [propext, Quot.sound]
+'Law149944702.models_iff' depends on axioms: [propext, Quot.sound]
+'Law149948457.models_iff' depends on axioms: [propext, Quot.sound]
+'Law149948639.models_iff' depends on axioms: [propext, Quot.sound]
+'Law149955111.models_iff' depends on axioms: [propext, Quot.sound]
+'Law149955500.models_iff' depends on axioms: [propext, Quot.sound]
+'Law149955907.models_iff' depends on axioms: [propext, Quot.sound]
+'Law149955913.models_iff' depends on axioms: [propext, Quot.sound]
+'Law149955925.models_iff' depends on axioms: [propext, Quot.sound]
+'Law157254554.models_iff' depends on axioms: [propext, Quot.sound]
+'Law157257366.models_iff' depends on axioms: [propext, Quot.sound]
+'Law157258264.models_iff' depends on axioms: [propext, Quot.sound]
+'Law157258878.models_iff' depends on axioms: [propext, Quot.sound]
+'Law157258932.models_iff' depends on axioms: [propext, Quot.sound]
+'Law157258961.models_iff' depends on axioms: [propext, Quot.sound]
+'Law163863870.models_iff' depends on axioms: [propext, Quot.sound]
+'Law163867138.models_iff' depends on axioms: [propext, Quot.sound]
+'Law163869006.models_iff' depends on axioms: [propext, Quot.sound]
+'Law163870947.models_iff' depends on axioms: [propext, Quot.sound]
+'Law163875310.models_iff' depends on axioms: [propext, Quot.sound]
+'Law163876110.models_iff' depends on axioms: [propext, Quot.sound]
+'Law163876945.models_iff' depends on axioms: [propext, Quot.sound]
+'Law42302852.models_iff' depends on axioms: [propext, Quot.sound]
+'Law42302946.models_iff' depends on axioms: [propext, Quot.sound]
+'Law42303162.models_iff' depends on axioms: [propext, Quot.sound]
+'Law42323122.models_iff' depends on axioms: [propext, Quot.sound]
+'Law42323216_implies_Law11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Law42323432.models_iff' depends on axioms: [propext, Quot.sound]
+'Law42358580.models_iff' depends on axioms: [propext, Quot.sound]
+'Law42358644.models_iff' depends on axioms: [propext, Quot.sound]
+'Law42358811.models_iff' depends on axioms: [propext, Quot.sound]
+'Law42358978.models_iff' depends on axioms: [propext, Quot.sound]
+'Law42359145.models_iff' depends on axioms: [propext, Quot.sound]
+'Law42359357.models_iff' depends on axioms: [propext, Quot.sound]
+'Law44390541.models_iff' depends on axioms: [propext, Quot.sound]
+'Law44410811.models_iff' depends on axioms: [propext, Quot.sound]
+'Law44445959.models_iff' depends on axioms: [propext, Quot.sound]
+'Law44446330.models_iff' depends on axioms: [propext, Quot.sound]
+'Law44446361.models_iff' depends on axioms: [propext, Quot.sound]
+'Law44446423.models_iff' depends on axioms: [propext, Quot.sound]
+'Law44446458.models_iff' depends on axioms: [propext, Quot.sound]
+'Law48217845.models_iff' depends on axioms: [propext, Quot.sound]
+'Law48272890.models_iff' depends on axioms: [propext, Quot.sound]
+'Law48273390.models_iff' depends on axioms: [propext, Quot.sound]
+'Law48273536.models_iff' depends on axioms: [propext, Quot.sound]
+'Law48273682.models_iff' depends on axioms: [propext, Quot.sound]
+'Law48273989.models_iff' depends on axioms: [propext, Quot.sound]
+'Law58075659.models_iff' depends on axioms: [propext, Quot.sound]
+'Law58095929.models_iff' depends on axioms: [propext, Quot.sound]
+'Law58130179.models_iff' depends on axioms: [propext, Quot.sound]
+'Law58130628.models_iff' depends on axioms: [propext, Quot.sound]
+'Law58131718.models_iff' depends on axioms: [propext, Quot.sound]
+'Law58131745.models_iff' depends on axioms: [propext, Quot.sound]
+'Law58131773.models_iff' depends on axioms: [propext, Quot.sound]
+'Law67953597.models_iff' depends on axioms: [propext, Quot.sound]
+'Law67953691.models_iff' depends on axioms: [propext, Quot.sound]
+'Law67953907.models_iff' depends on axioms: [propext, Quot.sound]
+'Law67957244.models_iff' depends on axioms: [propext, Quot.sound]
+'Law67957681.models_iff' depends on axioms: [propext, Quot.sound]
+'Law67957848.models_iff' depends on axioms: [propext, Quot.sound]
+'Law67958015.models_iff' depends on axioms: [propext, Quot.sound]
+'Law67958182.models_iff' depends on axioms: [propext, Quot.sound]
+'Law67958395.models_iff' depends on axioms: [propext, Quot.sound]
+'Law68185686.models_iff' depends on axioms: [propext, Quot.sound]
+'Law68189095.models_iff' depends on axioms: [propext, Quot.sound]
+'Law68189903.models_iff' depends on axioms: [propext, Quot.sound]
+'Law68189965.models_iff' depends on axioms: [propext, Quot.sound]
+'Law68189996.models_iff' depends on axioms: [propext, Quot.sound]
+'Law68190031.models_iff' depends on axioms: [propext, Quot.sound]
+'Law68653446.models_iff' depends on axioms: [propext, Quot.sound]
+'Law68653573.models_iff' depends on axioms: [propext, Quot.sound]
+'Law68653719.models_iff' depends on axioms: [propext, Quot.sound]
+'Law68653865.models_iff' depends on axioms: [propext, Quot.sound]
+'Law68654183.models_iff' depends on axioms: [propext, Quot.sound]
+'Law69577454.models_iff' depends on axioms: [propext, Quot.sound]
+'Law69580266.models_iff' depends on axioms: [propext, Quot.sound]
+'Law69581164.models_iff' depends on axioms: [propext, Quot.sound]
+'Law69581778.models_iff' depends on axioms: [propext, Quot.sound]
+'Law69581832.models_iff' depends on axioms: [propext, Quot.sound]
+'Law69581861.models_iff' depends on axioms: [propext, Quot.sound]
+'Law70970200.models_iff' depends on axioms: [propext, Quot.sound]
+'Law70973958.models_iff' depends on axioms: [propext, Quot.sound]
+'Law70978107.models_iff' depends on axioms: [propext, Quot.sound]
+'Law70978190.models_iff' depends on axioms: [propext, Quot.sound]
+'Law71553983.models_iff' depends on axioms: [propext, Quot.sound]
+'Law71557731.models_iff' depends on axioms: [propext, Quot.sound]
+'Law71558182.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73169267.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73173015.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73173204.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73179688.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73180065.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73180415.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73180442.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73180499.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73186121.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73198517.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73210913.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73231927.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73231955.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73285871.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73287395.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73288447.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73290663.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73292531.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73294472.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73298835.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73299635.models_iff' depends on axioms: [propext, Quot.sound]
+'Law73300470.models_iff' depends on axioms: [propext, Quot.sound]
+'Law75621653.models_iff' depends on axioms: [propext, Quot.sound]
+'Law75646445.models_iff' depends on axioms: [propext, Quot.sound]
+'Law75667496.models_iff' depends on axioms: [propext, Quot.sound]
+'Law75667651.models_iff' depends on axioms: [propext, Quot.sound]
+'Law89176740.models_iff' depends on axioms: [propext, Quot.sound]
+'Law89177565.models_iff' depends on axioms: [propext, Quot.sound]
+'Law89178865.models_iff' depends on axioms: [propext, Quot.sound]
+'Law89180041.models_iff' depends on axioms: [propext, Quot.sound]
+'Law89182328.models_iff' depends on axioms: [propext, Quot.sound]
+'Law89184615.models_iff' depends on axioms: [propext, Quot.sound]
+'Law89188156.models_iff' depends on axioms: [propext, Quot.sound]
+'Law89188210.models_iff' depends on axioms: [propext, Quot.sound]
+'Law89188239.models_iff' depends on axioms: [propext, Quot.sound]
+'Law90206751.models_iff' depends on axioms: [propext, Quot.sound]
+'Law90209038.models_iff' depends on axioms: [propext, Quot.sound]
+'Law90214894.models_iff' depends on axioms: [propext, Quot.sound]
+'Law90252914.models_iff' depends on axioms: [propext, Quot.sound]
+'Law90263396.models_iff' depends on axioms: [propext, Quot.sound]
+'Law90265736.models_iff' depends on axioms: [propext, Quot.sound]
+'Law90271271.models_iff' depends on axioms: [propext, Quot.sound]
+'Law90276806.models_iff' depends on axioms: [propext, Quot.sound]
+'Law90290863.models_iff' depends on axioms: [propext, Quot.sound]
+Matched 399 compiled theorem names and defining modules to PROGRESS.csv.
+Checked 399 theorem signatures and audited 599 named declarations.
+HN-equivalent: 358 proved, 0 failed, 0 skipped
+finite-equivalent: 42 proved, 0 failed, 0 skipped
+The patch matches the checked files and applies to the pinned ETP index.
+leanchecker: replaying 49 case modules
+replaying equational_theories.HNAllLaws.Ward
+replaying equational_theories.HNAllLaws.SquareChains
+replaying equational_theories.HNAllLaws.Replay
+replaying equational_theories.HNAllLaws.RecoveryFinite
+replaying equational_theories.HNAllLaws.Recovery05
+replaying equational_theories.HNAllLaws.Recovery04
+replaying equational_theories.HNAllLaws.Recovery03
+replaying equational_theories.HNAllLaws.Recovery02
+replaying equational_theories.HNAllLaws.Recovery01
+replaying equational_theories.HNAllLaws.PilotB
+replaying equational_theories.HNAllLaws.PilotA
+replaying equational_theories.HNAllLaws.PairedGroup
+replaying equational_theories.HNAllLaws.Middle
+replaying equational_theories.HNAllLaws.Laws
+replaying equational_theories.HNAllLaws.Forward90214894
+replaying equational_theories.HNAllLaws.Forward90209038
+replaying equational_theories.HNAllLaws.Forward90206751
+replaying equational_theories.HNAllLaws.Forward73299635
+replaying equational_theories.HNAllLaws.Forward73290663
+replaying equational_theories.HNAllLaws.Forward73288447
+replaying equational_theories.HNAllLaws.Forward73287395
+replaying equational_theories.HNAllLaws.Forward73285871
+replaying equational_theories.HNAllLaws.Forward71557731
+replaying equational_theories.HNAllLaws.Forward163869006
+replaying equational_theories.HNAllLaws.Forward163863870
+replaying equational_theories.HNAllLaws.Forward125133271
+replaying equational_theories.HNAllLaws.Forward105881506
+replaying equational_theories.HNAllLaws.Forward105877422
+replaying equational_theories.HNAllLaws.Forward102744082
+replaying equational_theories.HNAllLaws.Batch20
+replaying equational_theories.HNAllLaws.Batch19
+replaying equational_theories.HNAllLaws.Batch18
+replaying equational_theories.HNAllLaws.Batch17
+replaying equational_theories.HNAllLaws.Batch16
+replaying equational_theories.HNAllLaws.Batch15
+replaying equational_theories.HNAllLaws.Batch14
+replaying equational_theories.HNAllLaws.Batch13
+replaying equational_theories.HNAllLaws.Batch12
+replaying equational_theories.HNAllLaws.Batch11
+replaying equational_theories.HNAllLaws.Batch10
+replaying equational_theories.HNAllLaws.Batch09
+replaying equational_theories.HNAllLaws.Batch08
+replaying equational_theories.HNAllLaws.Batch07
+replaying equational_theories.HNAllLaws.Batch06
+replaying equational_theories.HNAllLaws.Batch05
+replaying equational_theories.HNAllLaws.Batch04
+replaying equational_theories.HNAllLaws.Batch03
+replaying equational_theories.HNAllLaws.Batch02
+replaying equational_theories.HNAllLaws.Batch01
+leanchecker passed for all declarations in 49 case modules.
+check.sh exit=0, seconds=537
+Finished Thu Dec 17 09:03:43 UTC 2026

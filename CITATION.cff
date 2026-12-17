@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Higman–Neumann laws in Lean: all equivalent and finite-equivalent laws of the Equational Theories Project"
+type: software
+authors:
+  - given-names: Hristian
+    family-names: Ignev
+repository-code: "https://github.com/hristian7/higman-neumann-all-laws"
+license: Apache-2.0
+version: "1.0"
+abstract: >-
+  Lean 4 proofs, built inside the Equational Theories Project at commit 6f6814bd, that each of the
+  178 other HN-equivalent laws in ETP's Higman–Neumann data file is equivalent to the Higman–Neumann
+  law (Equation 42323216) on all magmas, and that each of the 21 finite-equivalent laws implies it on
+  finite magmas, with the converse on all magmas. The classes were established by ETP's contributors;
+  this work adds machine-checked proofs. The proofs were found and formalized by AI agents under the
+  author's direction.
+keywords:
+  - equational theories
+  - magmas
+  - Higman–Neumann
+  - group division
+  - Lean 4
